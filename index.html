@@ -178,6 +178,17 @@ details p{margin-top:.8rem;color:#5d4b37;font-size:.96rem}
 footer a:hover{color:var(--ember-2)}
 @media (max-width:980px){.vid .wrap{grid-template-columns:1fr;gap:40px}.vid video{max-width:340px;margin-inline:auto}}
 
+/* GRILL */
+.grill{background:var(--char);color:var(--cream)}
+.grill .center p{color:#cbbba3}
+.grill-row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:2.6rem}
+.grill-row figure{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:9/14;background:#000}
+.grill-row video{width:100%;height:100%;object-fit:cover}
+.grill-row figcaption{position:absolute;left:14px;bottom:14px;background:rgba(22,16,11,.72);color:var(--cream);font-size:.82rem;font-weight:700;padding:.4rem .85rem;border-radius:999px;backdrop-filter:blur(6px)}
+.grill-wide{margin-top:18px;border-radius:var(--radius);overflow:hidden;aspect-ratio:16/7}
+.grill-wide img{width:100%;height:100%;object-fit:cover}
+@media (max-width:560px){.grill-row{grid-template-columns:1fr 1fr}.grill-row figure:first-child{grid-column:span 2;aspect-ratio:4/5}.grill-wide{aspect-ratio:4/3}}
+
 footer{background:#0f0b07;color:var(--muted);padding:34px 0;font-size:.86rem}
 footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
@@ -236,7 +247,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 </header>
 
 <section class="hero" id="top" style="padding:0">
-  <img class="poster" src="assets/taichan-gendut.jpg" alt="Sate Taichan Gendut Namu dengan sambal dan jeruk nipis" style="object-position:50% 60%">
+  <img class="poster" src="assets/hero-taichan.jpg" alt="Sate Taichan Gendut Namu dibakar di panggangan">
+  <video autoplay muted loop playsinline preload="auto" poster="assets/hero-taichan.jpg" aria-hidden="true"><source src="assets/hero-taichan.mp4" type="video/mp4"></video>
   <div class="wrap">
     <span class="badge"><span class="dot"></span><span data-i18n="badge">Namu Sate House · Spesialis Sate Taichan</span></span>
     <h1 data-i18n-html="hero_h1">Sate Taichan <em>Gendut</em>, andalan Namufood.</h1>
@@ -259,8 +271,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 <section class="story" id="cerita">
   <div class="wrap">
     <div class="story-visual reveal">
-      <img class="main" src="assets/taichan-gendut-2.jpg" alt="Sate Taichan Gendut Namu" style="object-position:50% 55%">
-      <img class="float" src="assets/katsu.jpg" alt="Katsu Namu matang">
+      <img class="main" src="assets/taichan-plate-2.jpg" alt="Sate Taichan Gendut Namu dengan jeruk nipis" style="object-position:50% 60%">
+      <img class="float" src="assets/trio-hand.jpg" alt="Sate Taichan, Bawah Pohon dan Lilit Namu">
       <div class="stamp"><b>Est.</b>Nov 2026</div>
     </div>
     <div class="reveal">
@@ -284,14 +296,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
       <p data-i18n="menu_p">Semua menu dikemas vacuum-sealed dan siap kamu masak atau panaskan di rumah. Detail harga dan pengiriman segera hadir, sementara itu silakan tanya lewat WhatsApp.</p>
     </div>
     <div class="menu-grid">
-      <article class="card feature reveal"><div class="card-img"><img src="assets/taichan-gendut.jpg" alt="Sate Taichan Gendut" loading="lazy" style="object-position:50% 60%"><span class="tag" data-i18n="tag_best">Spesialis</span></div>
+      <article class="card feature reveal"><div class="card-img"><img src="assets/taichan-plate.jpg" alt="Sate Taichan Gendut" loading="lazy" style="object-position:50% 55%"><span class="tag" data-i18n="tag_best">Spesialis</span></div>
         <div class="card-body"><h3>Sate Taichan Gendut</h3><p data-i18n="d_taichan">Menu spesialis Namu Sate House. Sate putih ala Jakarta dengan potongan ayam gendut dan juicy, dibumbui racikan khusus chef kami, paling nikmat dicocol sambal pedas dan perasan jeruk nipis.</p>
         <div class="price"><span data-i18n="price">Harga segera hadir</span><a href="#" class="wa-item" data-item="Sate Taichan Gendut" target="_blank" rel="noopener" data-i18n="ask">Tanya →</a></div></div></article>
-      <article class="card reveal"><div class="card-img"><img src="assets/sei.jpg" alt="Sate Bawah Pohon" loading="lazy"><span class="tag" data-i18n="tag_bp">Bumbu Bali</span></div>
+      <article class="card reveal"><div class="card-img"><img src="assets/bawah-pohon.jpg" alt="Sate Bawah Pohon" loading="lazy"><span class="tag" data-i18n="tag_bp">Bumbu Bali</span></div>
         <div class="card-body"><h3>Sate Bawah Pohon</h3><p data-i18n="d_bp">Potongan ayam besar ala taichan, tapi dibumbui racikan khas Bali yang kuning dan harum. Buat kamu yang suka taichan dengan rasa rempah.</p>
         <div class="price"><span data-i18n="price">Harga segera hadir</span><a href="#" class="wa-item" data-item="Sate Bawah Pohon" target="_blank" rel="noopener" data-i18n="ask">Tanya →</a></div></div></article>
-      <article class="card reveal"><div class="card-img"><img src="assets/lilit.jpg" alt="Sate Lilit" loading="lazy"><span class="tag" data-i18n="tag_lilit">Mini</span></div>
-        <div class="card-body"><h3>Sate Lilit</h3><p data-i18n="d_lilit">Sate lilit berbumbu kuning dengan ukuran kecil yang pas sekali gigit, dibakar hingga harum.</p>
+      <article class="card reveal"><div class="card-img"><img src="assets/lilit-grill.jpg" alt="Sate Lilit" loading="lazy"><span class="tag" data-i18n="tag_lilit">Bumbu Kuning</span></div>
+        <div class="card-body"><h3>Sate Lilit</h3><p data-i18n="d_lilit">Sate lilit berbumbu kuning khas Bali, dililitkan di tusuk bambu lalu dibakar hingga harum dan sedikit gosong di pinggirnya.</p>
         <div class="price"><span data-i18n="price">Harga segera hadir</span><a href="#" class="wa-item" data-item="Sate Lilit" target="_blank" rel="noopener" data-i18n="ask">Tanya →</a></div></div></article>
       <article class="card reveal"><div class="card-img"><img src="assets/katsu.jpg" alt="Katsu" loading="lazy"><span class="tag" data-i18n="tag_crispy">Crispy</span></div>
         <div class="card-body"><h3>Katsu</h3><p data-i18n="d_katsu">Dibalut panko yang renyah keemasan. Tinggal goreng atau panggang, cocok untuk lauk keluarga maupun bekal.</p>
@@ -300,6 +312,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
         <div class="card-body"><h3>Sei</h3><p data-i18n="d_sei">Menu baru yang sedang kami siapkan. Pantau Instagram kami untuk kabar peluncurannya.</p>
         <div class="price"><span data-i18n="soon">Coming soon</span><a href="https://www.instagram.com/namufoodofficial/" target="_blank" rel="noopener" data-i18n="follow">Follow IG →</a></div></div></article>
     </div>
+  </div>
+</section>
+
+<section class="grill" id="panggangan">
+  <div class="wrap">
+    <div class="center reveal"><span class="eyebrow" data-i18n="grill_eyebrow">Langsung dari panggangan</span><h2 data-i18n-html="grill_h2">Dibakar fresh, <em>harumnya sampai sini</em></h2><p data-i18n="grill_p">Setiap tusuk dibakar di atas arang sampai matang merata. Ini tiga andalan Namu Sate House saat di panggangan.</p></div>
+    <div class="grill-row">
+      <figure class="reveal"><video autoplay muted loop playsinline preload="metadata" poster="assets/loop-taichan.jpg"><source src="assets/loop-taichan.mp4" type="video/mp4"></video><figcaption data-i18n="gcap1">Sate Taichan Gendut</figcaption></figure>
+      <figure class="reveal"><video autoplay muted loop playsinline preload="metadata" poster="assets/loop-bawah-pohon.jpg"><source src="assets/loop-bawah-pohon.mp4" type="video/mp4"></video><figcaption data-i18n="gcap2">Sate Bawah Pohon</figcaption></figure>
+      <figure class="reveal"><video autoplay muted loop playsinline preload="metadata" poster="assets/loop-lilit.jpg"><source src="assets/loop-lilit.mp4" type="video/mp4"></video><figcaption data-i18n="gcap3">Sate Lilit</figcaption></figure>
+    </div>
+    <div class="grill-wide reveal"><img src="assets/trio-grill.jpg" alt="Sate Taichan, Lilit dan Bawah Pohon di panggangan" loading="lazy"></div>
   </div>
 </section>
 
@@ -344,10 +368,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   <div class="wrap">
     <div class="center reveal"><span class="eyebrow" data-i18n="gal_eyebrow">Dari dapur kami</span><h2 data-i18n-html="gal_h2">Dikemas rapi, <em>sampai dengan aman</em></h2></div>
     <div class="gallery-grid">
-      <figure class="reveal"><img src="assets/packs.jpg" alt="Paket sate Namu" loading="lazy"><figcaption data-i18n="cap1">Satu paket, banyak pilihan</figcaption></figure>
-      <figure class="reveal"><img src="assets/sei.jpg" alt="Sate Bawah Pohon" loading="lazy"><figcaption>Sate Bawah Pohon</figcaption></figure>
+      <figure class="reveal"><img src="assets/trio-top.jpg" alt="Tiga andalan Namu Sate House" loading="lazy"><figcaption data-i18n="cap5">Tiga andalan Namu</figcaption></figure>
+      <figure class="reveal"><img src="assets/taichan-served.jpg" alt="Sate Taichan Gendut siap disajikan" loading="lazy" style="object-position:50% 70%"><figcaption data-i18n="cap6">Siap disajikan</figcaption></figure>
       <figure class="reveal"><img src="assets/bag.jpg" alt="Tas hantaran Namu" loading="lazy"><figcaption data-i18n="cap3">Siap jadi hantaran</figcaption></figure>
-      <figure class="reveal"><img src="assets/lineup.jpg" alt="Lineup menu Namu" loading="lazy" style="object-position:50% 40%"><figcaption data-i18n="cap4">Vacuum-sealed per menu</figcaption></figure>
+      <figure class="reveal"><img src="assets/packs-new.jpg" alt="Paket vacuum-sealed Namu" loading="lazy"><figcaption data-i18n="cap4">Vacuum-sealed per menu</figcaption></figure>
     </div>
   </div>
 </section>
@@ -395,7 +419,7 @@ const T={
   menu_eyebrow:"Menu",menu_h2:"Menu <em>Namu Sate House</em>",menu_p:"Semua menu dikemas vacuum-sealed dan siap kamu masak atau panaskan di rumah. Detail harga dan pengiriman segera hadir, sementara itu silakan tanya lewat WhatsApp.",
   tag_best:"Spesialis",tag_bali:"Bumbu Kuning",tag_smoke:"Segera hadir",tag_crispy:"Crispy",price:"Harga segera hadir",ask:"Tanya →",soon:"Coming soon",follow:"Follow IG →",
   d_taichan:"Menu spesialis Namu Sate House. Sate putih ala Jakarta dengan potongan ayam gendut dan juicy, dibumbui racikan khusus chef kami, paling nikmat dicocol sambal pedas dan perasan jeruk nipis.",
-  d_bp:"Potongan ayam besar ala taichan, tapi dibumbui racikan khas Bali yang kuning dan harum. Buat kamu yang suka taichan dengan rasa rempah.",d_lilit:"Sate lilit berbumbu kuning dengan ukuran kecil yang pas sekali gigit, dibakar hingga harum.",tag_lilit:"Mini",tag_bp:"Bumbu Bali",
+  d_bp:"Potongan ayam besar ala taichan, tapi dibumbui racikan khas Bali yang kuning dan harum. Buat kamu yang suka taichan dengan rasa rempah.",d_lilit:"Sate lilit berbumbu kuning khas Bali, dililitkan di tusuk bambu lalu dibakar hingga harum dan sedikit gosong di pinggirnya.",tag_lilit:"Bumbu Kuning",tag_bp:"Bumbu Bali",grill_eyebrow:"Langsung dari panggangan",grill_h2:"Dibakar fresh, <em>harumnya sampai sini</em>",grill_p:"Setiap tusuk dibakar di atas arang sampai matang merata. Ini tiga andalan Namu Sate House saat di panggangan.",gcap1:"Sate Taichan Gendut",gcap2:"Sate Bawah Pohon",gcap3:"Sate Lilit",cap5:"Tiga andalan Namu",cap6:"Siap disajikan",
   d_sei:"Menu baru yang sedang kami siapkan. Pantau Instagram kami untuk kabar peluncurannya.",
   d_katsu:"Dibalut panko yang renyah keemasan. Tinggal goreng atau panggang, cocok untuk lauk keluarga maupun bekal.",
   vid_eyebrow:"Kisah Sate Taichan",vid_h2:"Sate kok <em>pucat?</em> Justru itu rahasianya.",
@@ -431,7 +455,7 @@ const T={
   menu_eyebrow:"Menu",menu_h2:"The <em>Namu Sate House</em> menu",menu_p:"Every item comes vacuum-sealed, ready to cook or reheat at home. Pricing and delivery details are coming soon. In the meantime, ask us on WhatsApp.",
   tag_best:"Specialty",tag_bali:"Yellow Spice",tag_smoke:"Coming soon",tag_crispy:"Crispy",price:"Price coming soon",ask:"Ask →",soon:"Coming soon",follow:"Follow IG →",
   d_taichan:"Namu Sate House's specialty. Jakarta-style white satay with chunky, juicy chicken in our chef's special marinade, best dipped in fiery sambal with a squeeze of lime.",
-  d_bp:"Chunky taichan-style chicken skewers in a golden Balinese spice blend. For taichan lovers who want more spice.",d_lilit:"Small, bite-sized sate lilit in a golden yellow spice blend, grilled until fragrant.",tag_lilit:"Mini",tag_bp:"Balinese Spice",
+  d_bp:"Chunky taichan-style chicken skewers in a golden Balinese spice blend. For taichan lovers who want more spice.",d_lilit:"Balinese sate lilit in a golden yellow spice blend, wrapped around bamboo skewers and grilled until fragrant and lightly charred.",tag_lilit:"Yellow Spice",tag_bp:"Balinese Spice",grill_eyebrow:"Fresh off the grill",grill_h2:"Grilled fresh, <em>you can almost smell it</em>",grill_p:"Every skewer is grilled over charcoal until evenly cooked. Here are Namu Sate House's three signatures on the grill.",gcap1:"Sate Taichan Gendut",gcap2:"Sate Bawah Pohon",gcap3:"Sate Lilit",cap5:"Namu's three signatures",cap6:"Ready to serve",
   d_sei:"A new dish we're still perfecting. Follow our Instagram for launch news.",
   d_katsu:"Coated in golden, crunchy panko. Just fry or bake, perfect for family meals or lunch boxes.",
   vid_eyebrow:"The Taichan Story",vid_h2:"Pale satay? <em>That's the secret.</em>",
