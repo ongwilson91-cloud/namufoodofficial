@@ -191,6 +191,23 @@ footer a:hover{color:var(--ember-2)}
 .grill-wide img{width:100%;height:100%;object-fit:cover}
 @media (max-width:560px){.grill-row{grid-template-columns:1fr 1fr}.grill-row figure:first-child{grid-column:span 2;aspect-ratio:4/5}.grill-wide{aspect-ratio:4/3}}
 
+/* GUIDE */
+.guide{background:var(--cream)}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:2.2rem 0 1.6rem}
+.tabs button{border:1px solid #e0d2ba;background:#fff;color:var(--ink);font:700 .92rem var(--sans);padding:.7rem 1.2rem;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--espresso);color:var(--cream);border-color:var(--espresso)}
+.panel{max-width:860px;margin:0 auto}
+.panel[hidden]{display:none}
+.gcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.gcard{background:#fff;border:1px solid #eadcc4;border-radius:var(--radius);padding:1.5rem 1.4rem}
+.gcard h3{font-size:1.15rem;margin-bottom:.35rem}
+.gcard .pill-s{display:inline-block;background:var(--cream-2);color:var(--brown);font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:.3rem .7rem;border-radius:999px;margin-bottom:.8rem}
+.gcard p,.gcard li{font-size:.94rem;color:#4a3a2a}
+.gcard ol{padding-left:1.2rem;display:grid;gap:.35rem;margin-top:.4rem}
+.gnote{background:var(--brown);color:var(--cream);border-radius:16px;padding:1rem 1.2rem;margin-bottom:16px;font-weight:600;font-size:.95rem;display:flex;gap:.7rem;align-items:flex-start}
+html[lang="en"] .l-id{display:none}
+html[lang="id"] .l-en{display:none}
+
 footer{background:#0f0b07;color:var(--muted);padding:34px 0;font-size:.86rem}
 footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
@@ -236,6 +253,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
       <a href="#menu" data-i18n="nav_menu">Menu</a>
       <a href="#kisah" data-i18n="nav_vid">Kisah Taichan</a>
       <a href="#cara-pesan" data-i18n="nav_how">Cara Pesan</a>
+      <a href="#panduan" data-i18n="nav_guide">Penyajian</a>
       <a href="#faq">FAQ</a>
       <a href="https://www.instagram.com/namufoodofficial/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ig-ico"><use href="#ig"/></svg></a>
     </nav>
@@ -366,6 +384,58 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   </div>
 </section>
 
+<section class="guide" id="panduan">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow"><span class="l-id">Panduan</span><span class="l-en">Guide</span></span>
+      <h2><span class="l-id">Panduan Penyimpanan <em>&amp; Penyajian</em></span><span class="l-en">Storage <em>&amp; Serving Guide</em></span></h2>
+    </div>
+    <div class="tabs reveal" role="tablist">
+      <button role="tab" aria-selected="true" aria-controls="p-simpan"><span class="l-id">🧊 Penyimpanan</span><span class="l-en">🧊 Storage</span></button>
+      <button role="tab" aria-selected="false" aria-controls="p-sate"><span class="l-id">🍢 Menghangatkan Sate</span><span class="l-en">🍢 Reheating Satay</span></button>
+      <button role="tab" aria-selected="false" aria-controls="p-katsu"><span class="l-id">🍗 Menghangatkan Chicken Katsu</span><span class="l-en">🍗 Reheating Chicken Katsu</span></button>
+    </div>
+
+    <div class="panel" id="p-simpan" role="tabpanel">
+      <div class="gcards">
+        <div class="gcard"><span class="pill-s"><span class="l-id">Daya Simpan</span><span class="l-en">Shelf life</span></span><h3>Freezer (-18°C)</h3>
+          <p class="l-id">Tahan hingga 2 minggu dalam kondisi kemasan tertutup rapat.</p>
+          <p class="l-en">Keeps for up to 2 weeks with the pack tightly sealed.</p></div>
+        <div class="gcard"><span class="pill-s"><span class="l-id">Persiapan (Defrost)</span><span class="l-en">Prep (defrost)</span></span><h3><span class="l-id">Chiller / Kulkas Bawah</span><span class="l-en">Chiller / fridge</span></h3>
+          <p class="l-id">Turunkan produk dari freezer ke kulkas bawah beberapa jam sebelum dimasak (proses defrost) hingga tidak beku lagi.</p>
+          <p class="l-en">Move the product from the freezer to the fridge a few hours before cooking (defrosting) until it is no longer frozen.</p></div>
+      </div>
+    </div>
+
+    <div class="panel" id="p-sate" role="tabpanel" hidden>
+      <div class="gnote"><span>⚠️</span><span><span class="l-id">Pastikan sate sudah tidak beku sebelum dimasak. Pilih salah satu cara:</span><span class="l-en">Make sure the satay is fully defrosted before cooking. Choose one method:</span></span></div>
+      <div class="gcards">
+        <div class="gcard"><span class="pill-s"><span class="l-id">Metode 1</span><span class="l-en">Method 1</span></span><h3><span class="l-id">Pan-Sear &amp; Steam (Teflon)</span><span class="l-en">Pan-sear &amp; steam (non-stick pan)</span></h3>
+          <ol class="l-id"><li>Buka kemasan vacuum.</li><li>Panaskan teflon anti lengket dengan sedikit minyak (api kecil-sedang).</li><li>Masukkan sate, tambahkan sedikit air (sekitar 1–2 sdm) untuk efek steaming agar tetap juicy.</li><li>Tutup teflon, balik sisi sate di pertengahan waktu, lalu tutup kembali.</li><li>Masak total sekitar 5–7 menit hingga hangat merata.</li></ol>
+          <ol class="l-en"><li>Open the vacuum pack.</li><li>Heat a non-stick pan with a little oil (low-medium heat).</li><li>Add the satay and a splash of water (about 1–2 tbsp) to steam it so it stays juicy.</li><li>Cover the pan, flip the satay halfway through, then cover again.</li><li>Cook for about 5–7 minutes in total until evenly warm.</li></ol></div>
+        <div class="gcard"><span class="pill-s"><span class="l-id">Metode 2</span><span class="l-en">Method 2</span></span><h3>Air Fryer</h3>
+          <ol class="l-id"><li>Buka kemasan vacuum dan letakkan sate di air fryer.</li><li>Masak di suhu 170°C–180°C selama 5–7 menit (balik di pertengahan waktu) hingga hangat merata.</li></ol>
+          <ol class="l-en"><li>Open the vacuum pack and place the satay in the air fryer.</li><li>Cook at 170°C–180°C for 5–7 minutes (flip halfway) until evenly warm.</li></ol></div>
+      </div>
+    </div>
+
+    <div class="panel" id="p-katsu" role="tabpanel" hidden>
+      <div class="gnote"><span>⚠️</span><span><span class="l-id">Pastikan katsu sudah tidak beku sebelum dimasak. Pilih salah satu cara:</span><span class="l-en">Make sure the katsu is fully defrosted before cooking. Choose one method:</span></span></div>
+      <div class="gcards">
+        <div class="gcard"><span class="pill-s"><span class="l-id">Metode 1</span><span class="l-en">Method 1</span></span><h3>Air Fryer</h3>
+          <ol class="l-id"><li>Masukkan katsu ke dalam air fryer.</li><li>Masak di suhu 170°C–180°C selama 5–7 menit (balik di pertengahan waktu) hingga renyah dan hangat merata.</li></ol>
+          <ol class="l-en"><li>Place the katsu in the air fryer.</li><li>Cook at 170°C–180°C for 5–7 minutes (flip halfway) until crispy and evenly warm.</li></ol></div>
+        <div class="gcard"><span class="pill-s"><span class="l-id">Metode 2</span><span class="l-en">Method 2</span></span><h3><span class="l-id">Goreng Ulang</span><span class="l-en">Re-fry</span></h3>
+          <ol class="l-id"><li>Panaskan minyak dengan api sedang (jangan terlalu panas agar tidak cepat gosong).</li><li>Goreng selama kurang lebih 5 menit hingga hangat merata, lalu tiriskan.</li></ol>
+          <ol class="l-en"><li>Heat oil over medium heat (not too hot, so it doesn't burn quickly).</li><li>Fry for about 5 minutes until evenly warm, then drain.</li></ol></div>
+        <div class="gcard"><span class="pill-s"><span class="l-id">Metode 3</span><span class="l-en">Method 3</span></span><h3><span class="l-id">Pan-Sear &amp; Steam (Teflon)</span><span class="l-en">Pan-sear &amp; steam (non-stick pan)</span></h3>
+          <ol class="l-id"><li>Panaskan teflon anti lengket dengan sedikit minyak (api kecil-sedang).</li><li>Masukkan katsu, beri sedikit percikan air untuk uap panas, lalu tutup teflon.</li><li>Balik katsu dan masak total sekitar 5–7 menit hingga hangat merata.</li></ol>
+          <ol class="l-en"><li>Heat a non-stick pan with a little oil (low-medium heat).</li><li>Add the katsu, sprinkle a little water to create steam, then cover the pan.</li><li>Flip the katsu and cook for about 5–7 minutes in total until evenly warm.</li></ol></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="gallery">
   <div class="wrap">
     <div class="center reveal"><span class="eyebrow" data-i18n="gal_eyebrow">Dari dapur kami</span><h2 data-i18n-html="gal_h2">Dikemas rapi, <em>sampai dengan aman</em></h2></div>
@@ -385,7 +455,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
       <details open><summary data-i18n="q1">Berapa harganya?</summary><p data-i18n="a1">Daftar harga resmi segera hadir. Sementara itu, silakan tanya langsung lewat WhatsApp 0878-4277-1981.</p></details>
       <details><summary data-i18n="q2">Pengiriman ke mana saja dan kapan?</summary><p data-i18n="a2">Info area dan jadwal pengiriman sedang kami finalkan dan segera hadir di website ini serta Instagram @namufoodofficial.</p></details>
       <details><summary data-i18n="q3">Kapan menu Sei tersedia?</summary><p data-i18n="a3">Sei sedang kami siapkan dan segera hadir. Follow Instagram @namufoodofficial supaya tidak ketinggalan kabarnya.</p></details>
-      <details><summary data-i18n="q4">Bagaimana cara menyimpannya?</summary><p data-i18n="a4">Simpan kemasan vacuum di freezer setibanya di rumah. Untuk tips memasak dan penyajian, tanyakan saja lewat WhatsApp.</p></details>
+      <details><summary data-i18n="q4">Bagaimana cara menyimpannya?</summary><p data-i18n="a4">Simpan di freezer (-18°C), tahan hingga 2 minggu dalam kemasan tertutup rapat. Cara defrost dan menghangatkan ada di bagian Panduan Penyimpanan &amp; Penyajian di atas.</p></details>
       <details><summary data-i18n="q5">Bisa pesan untuk acara atau hantaran?</summary><p data-i18n="a5">Bisa. Ceritakan kebutuhanmu lewat WhatsApp, nanti kami bantu atur paketnya.</p></details>
     </div>
   </div>
@@ -409,7 +479,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 <script>
 const WA="6287842771981";
 const T={
- id:{nav_story:"Cerita",nav_menu:"Menu",nav_vid:"Kisah Taichan",nav_how:"Cara Pesan",cta_short:"Pesan",badge:"Namu Sate House · Spesialis Sate Taichan",
+ id:{nav_story:"Cerita",nav_menu:"Menu",nav_vid:"Kisah Taichan",nav_how:"Cara Pesan",nav_guide:"Penyajian",cta_short:"Pesan",badge:"Namu Sate House · Spesialis Sate Taichan",
   hero_h1:"Sate Taichan <em>Gendut</em>, andalan Namufood.",
   hero_lead:"Potongan ayam gendut dan juicy dengan racikan khusus chef kami, gurih tanpa bumbu kacang, paling nikmat dicocol sambal pedas dan perasan jeruk nipis. Dibuat rumahan dan dikemas vacuum-sealed.",
   cta_main:"Pesan via WhatsApp",cta_menu:"Lihat Menu →",meta1b:"Taichan Gendut",meta1:"Menu spesialis",meta2:"Rasa tetap terjaga",meta3b:"Segera hadir",meta3:"Info harga & pengiriman",
@@ -440,12 +510,12 @@ const T={
   q1:"Berapa harganya?",a1:"Daftar harga resmi segera hadir. Sementara itu, silakan tanya langsung lewat WhatsApp 0878-4277-1981.",
   q2:"Pengiriman ke mana saja dan kapan?",a2:"Info area dan jadwal pengiriman sedang kami finalkan dan segera hadir di website ini serta Instagram @namufoodofficial.",
   q3:"Kapan menu Sei tersedia?",a3:"Sei sedang kami siapkan dan segera hadir. Follow Instagram @namufoodofficial supaya tidak ketinggalan kabarnya.",
-  q4:"Bagaimana cara menyimpannya?",a4:"Simpan kemasan vacuum di freezer setibanya di rumah. Untuk tips memasak dan penyajian, tanyakan saja lewat WhatsApp.",
+  q4:"Bagaimana cara menyimpannya?",a4:"Simpan di freezer (-18°C), tahan hingga 2 minggu dalam kemasan tertutup rapat. Cara defrost dan menghangatkan ada di bagian Panduan Penyimpanan & Penyajian di atas.",
   q5:"Bisa pesan untuk acara atau hantaran?",a5:"Bisa. Ceritakan kebutuhanmu lewat WhatsApp, nanti kami bantu atur paketnya.",
   cta_h2:"Jadilah <em>tamu</em> pertama kami.",cta_p:"Cobain Sate Taichan Gendut dari Namufood. Chat kami di WhatsApp, dan follow Instagram untuk update menu terbaru.",foot:"Namu Sate House · Spesialis Sate Taichan Gendut",
   wa_msg:"Halo Namufood, saya mau pesan Sate Taichan Gendut dari Namufood 🙏",wa_item:"Halo Namufood, saya mau tanya harga & paket {item} dari Namufood 🙏",
   title:"Namufood — Spesialis Sate Taichan Gendut | Namu Sate House"},
- en:{nav_story:"Our Story",nav_menu:"Menu",nav_vid:"Taichan Story",nav_how:"How to Order",cta_short:"Order",badge:"Namu Sate House · Sate Taichan Specialist",
+ en:{nav_story:"Our Story",nav_menu:"Menu",nav_vid:"Taichan Story",nav_how:"How to Order",nav_guide:"Serving",cta_short:"Order",badge:"Namu Sate House · Sate Taichan Specialist",
   hero_h1:"Sate Taichan <em>Gendut</em>, the pride of Namufood.",
   hero_lead:"Chunky, juicy chicken skewers in our chef's special marinade, savoury without peanut sauce, best dipped in fiery sambal with a squeeze of lime. Homemade and vacuum-sealed.",
   cta_main:"Order on WhatsApp",cta_menu:"See the Menu →",meta1b:"Taichan Gendut",meta1:"Our specialty",meta2:"Flavour locked in",meta3b:"Coming soon",meta3:"Pricing & delivery info",
@@ -476,7 +546,7 @@ const T={
   q1:"How much does it cost?",a1:"Our official price list is coming soon. In the meantime, ask us on WhatsApp at 0878-4277-1981.",
   q2:"Where and when do you deliver?",a2:"Delivery area and schedule are being finalised and will be announced here and on Instagram @namufoodofficial soon.",
   q3:"When will Sei be available?",a3:"Sei is in the works and coming soon. Follow @namufoodofficial on Instagram so you don't miss it.",
-  q4:"How should I store it?",a4:"Put the vacuum packs in the freezer as soon as they arrive. Ask us on WhatsApp for cooking and serving tips.",
+  q4:"How should I store it?",a4:"Keep it in the freezer (-18°C) for up to 2 weeks in its sealed pack. Defrosting and reheating steps are in the Storage & Serving Guide above.",
   q5:"Can I order for events or gifts?",a5:"Absolutely. Tell us what you need on WhatsApp and we'll help put a package together.",
   cta_h2:"Be our <em>first guest</em>.",cta_p:"Try Sate Taichan Gendut from Namufood. Chat with us on WhatsApp and follow our Instagram for the latest menu updates.",foot:"Namu Sate House · Sate Taichan Gendut Specialist",
   wa_msg:"Hi Namufood, I'd like to order Sate Taichan Gendut from Namufood 🙏",wa_item:"Hi Namufood, I'd like to ask about the price & packs for {item} from Namufood 🙏",
@@ -497,6 +567,7 @@ document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>setLang(b.dat
 let start="id";try{start=localStorage.getItem("namu-lang")||"id"}catch(e){}
 if(location.hash==="#en")start="en";
 setLang(start);
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b));document.querySelectorAll(".panel").forEach(p=>p.hidden=p.id!==b.getAttribute("aria-controls"))});
 const nav=document.getElementById("nav");
 addEventListener("scroll",()=>nav.classList.toggle("scrolled",scrollY>40),{passive:true});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
