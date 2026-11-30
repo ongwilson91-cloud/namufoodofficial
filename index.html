@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
 <title>Namufood — Spesialis Sate Taichan Gendut | Namu Sate House</title>
 <meta name="description" content="Namufood (Namu Sate House): spesialis Sate Taichan Gendut. Juga ada Sate Bawah Pohon, Sate Lilit dan Katsu, dikemas vacuum-sealed. Sei segera hadir.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,7 +38,7 @@ h2 em,h1 em{font-style:italic;font-weight:500;color:var(--ember-2)}
 .nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s,padding .3s;padding:18px 0}
 .nav.scrolled{background:rgba(22,16,11,.88);backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(255,255,255,.06);padding:10px 0}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
-.nav-logo img{height:46px;width:auto}
+.nav-logo img{height:40px;width:auto}
 .nav-links{display:flex;gap:1.8rem;color:var(--cream);font-weight:600;font-size:.92rem}
 .nav-links a{opacity:.82}.nav-links a:hover{opacity:1;color:var(--ember-2)}
 .nav-right{display:flex;align-items:center;gap:.7rem}
@@ -154,7 +156,7 @@ details p{margin-top:.8rem;color:#5d4b37;font-size:.96rem}
 .cta{background:var(--ink);color:var(--cream);text-align:center;position:relative;overflow:hidden}
 .cta::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 120%,rgba(232,116,44,.35),transparent 60%)}
 .cta .wrap{position:relative}
-.cta img.logo{width:min(220px,60vw);margin:0 auto 2rem}
+.cta img.logo{width:min(260px,64vw);margin:0 auto 2rem}
 .cta h2{max-width:16ch;margin-inline:auto}
 .cta p{color:#cbbba3;margin:1.2rem auto 2rem;max-width:50ch}
 .cta .contact{margin-top:1.4rem;font-size:.9rem;color:var(--muted)}
@@ -228,7 +230,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
 <header class="nav" id="nav">
   <div class="wrap">
-    <a href="#top" class="nav-logo"><img src="assets/logo.png" alt="Namufood · Namu Sate House"></a>
+    <a href="#top" class="nav-logo"><img src="assets/logo-namu-white.png" alt="Namu Food Official"></a>
     <nav class="nav-links">
       <a href="#cerita" data-i18n="nav_story">Cerita</a>
       <a href="#menu" data-i18n="nav_menu">Menu</a>
@@ -391,7 +393,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
 <section class="cta">
   <div class="wrap reveal">
-    <img class="logo" src="assets/logo.png" alt="Namufood · Namu Sate House">
+    <img class="logo" src="assets/logo-namu-white.png" alt="Namu Food Official">
     <h2 data-i18n-html="cta_h2">Jadilah <em>tamu</em> pertama kami.</h2>
     <p data-i18n="cta_p">Cobain Sate Taichan Gendut dari Namufood. Chat kami di WhatsApp, dan follow Instagram untuk update menu terbaru.</p>
     <div class="actions"><a class="btn btn-wa wa-link" href="#" target="_blank" rel="noopener"><svg class="wa-ico"><use href="#wa"/></svg><span data-i18n="cta_main">Pesan via WhatsApp</span></a>
