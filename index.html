@@ -276,6 +276,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 .extra .ctrl{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .extra select{width:auto}
 .pack-note{text-align:center;margin-top:1.4rem;font-size:.84rem;color:var(--muted);position:relative}
+.mixer{display:grid;gap:6px;background:rgba(0,0,0,.25);border-radius:12px;padding:.7rem .8rem}
+.mixer[hidden]{display:none}
+.mixer .mh{font-size:.8rem;color:var(--muted)}
+.mixer .mr{display:flex;justify-content:space-between;align-items:center;font-size:.88rem}
+.mixer .qty{background:transparent;border-color:rgba(255,255,255,.25)}
+.mixer .qty button,.mixer .qty span{color:var(--cream)}
+.mixer .bad{color:#ff9a8a;font-size:.8rem;font-weight:700}
+.hint{font-size:.82rem;font-weight:700;color:#ffb38a;width:100%}
+.warn{background:#fde5d6;color:#8a3a10;border-radius:12px;padding:.6rem .8rem;font-size:.85rem;font-weight:700;margin-bottom:.8rem}
 /* CART */
 .cartbar{position:fixed;left:50%;bottom:18px;transform:translate(-50%,140%);z-index:70;display:flex;align-items:center;gap:14px;background:var(--cream);color:var(--ink);border-radius:999px;padding:.55rem .6rem .55rem 1.2rem;box-shadow:0 18px 50px -12px rgba(0,0,0,.6);transition:transform .35s cubic-bezier(.2,.8,.2,1);width:min(560px,calc(100vw - 28px))}
 .cartbar.show{transform:translate(-50%,0)}
@@ -418,14 +427,14 @@ body.has-cart .fab{bottom:90px}
 
 <section class="packs" id="paket">
   <div class="wrap">
-    <div class="center reveal"><span class="eyebrow" data-i18n="pk_eyebrow">Paket Protein</span><h2 data-i18n-html="pk_h2">Buat kamu yang <em>lagi bulking</em></h2><p data-i18n="pk_p">Daging ayam utuh, potongan gendut ±33 gr per tusuk, dibakar tanpa saus kacang. Pilih ukuran sesuai target harianmu, lalu pilih rasanya.</p></div>
+    <div class="center reveal"><span class="eyebrow" data-i18n="pk_eyebrow">Paket Protein</span><h2 data-i18n-html="pk_h2">Buat kamu yang <em>lagi bulking</em></h2><p data-i18n="pk_p">Dada ayam fresh tanpa pengawet, ±30 gr protein per 100 gr, potongan gendut ±33 gr per tusuk. Pilih ukuran sesuai target harianmu, satu rasa atau campur. Sambal sudah termasuk.</p></div>
     <div class="pack-grid">
-      <div class="pack reveal" data-pack="s"><span class="lvl" data-i18n="pk1_l">Reguler</span><h3>Newbie</h3><div class="amt">Rp39.000</div><ul><li data-i18n="pk1_a">6 tusuk</li><li data-i18n="pk1_b">±200 gr daging ayam</li><li data-i18n="pk1_c">Pas untuk 1 kali makan</li></ul><select aria-label="Rasa"></select><button class="add-btn" type="button" data-i18n="add">+ Tambah ke pesanan</button></div>
-      <div class="pack hot reveal" data-pack="m"><span class="ribbon" data-i18n="pk_pop">Paling pas</span><span class="lvl" data-i18n="pk2_l">Medium</span><h3>Gym Bro</h3><div class="amt">Rp55.000</div><ul><li data-i18n="pk2_a">9 tusuk</li><li data-i18n="pk2_b">±300 gr daging ayam</li><li data-i18n="pk2_c">Hemat Rp3.500 dibanding satuan</li></ul><select aria-label="Rasa"></select><button class="add-btn" type="button" data-i18n="add">+ Tambah ke pesanan</button></div>
-      <div class="pack reveal" data-pack="l"><span class="lvl" data-i18n="pk3_l">Large</span><h3>Body Builder</h3><div class="amt">Rp94.000</div><ul><li data-i18n="pk3_a">15 tusuk</li><li data-i18n="pk3_b">±500 gr daging ayam</li><li data-i18n="pk3_c">Stok meal prep beberapa hari</li></ul><select aria-label="Rasa"></select><button class="add-btn" type="button" data-i18n="add">+ Tambah ke pesanan</button></div>
+      <div class="pack reveal" data-pack="s"><span class="lvl" data-i18n="pk1_l">Reguler</span><h3>Newbie</h3><div class="amt">Rp39.000</div><ul><li data-i18n="pk1_a">6 tusuk</li><li data-i18n="pk1_b">±200 gr daging ayam</li><li data-i18n="pk1_p">±60 gr protein</li><li data-i18n="pk1_c">Pas untuk 1 kali makan</li></ul><select aria-label="Rasa"></select><div class="mixer" hidden></div><button class="add-btn" type="button" data-i18n="add">+ Tambah ke pesanan</button></div>
+      <div class="pack hot reveal" data-pack="m"><span class="ribbon" data-i18n="pk_pop">Paling pas</span><span class="lvl" data-i18n="pk2_l">Medium</span><h3>Gym Bro</h3><div class="amt">Rp55.000</div><ul><li data-i18n="pk2_a">9 tusuk</li><li data-i18n="pk2_b">±300 gr daging ayam</li><li data-i18n="pk2_p">±90 gr protein</li><li data-i18n="pk2_c">Hemat Rp3.500 dibanding satuan</li></ul><select aria-label="Rasa"></select><div class="mixer" hidden></div><button class="add-btn" type="button" data-i18n="add">+ Tambah ke pesanan</button></div>
+      <div class="pack reveal" data-pack="l"><span class="lvl" data-i18n="pk3_l">Large</span><h3>Body Builder</h3><div class="amt">Rp94.000</div><ul><li data-i18n="pk3_a">15 tusuk</li><li data-i18n="pk3_b">±500 gr daging ayam</li><li data-i18n="pk3_p">±150 gr protein</li><li data-i18n="pk3_c">Stok meal prep beberapa hari</li></ul><select aria-label="Rasa"></select><div class="mixer" hidden></div><button class="add-btn" type="button" data-i18n="add">+ Tambah ke pesanan</button></div>
     </div>
-    <div class="extra reveal"><div><b data-i18n="ex_t">Kurang nendang? Tambah satuan</b><div style="color:var(--muted);font-size:.88rem" data-i18n="ex_p">Rp6.500 per tusuk, rasa bebas pilih.</div></div><div class="ctrl"><select aria-label="Rasa" id="exFlavor"></select><button class="add-btn" type="button" id="exAdd" data-i18n="ex_btn">+ 1 tusuk</button></div></div>
-    <p class="pack-note" data-i18n="pk_note">Berat ±, bisa sedikit berbeda per batch. Harga belum termasuk ongkir.</p>
+    <div class="extra reveal"><div><b data-i18n="ex_t">Kurang nendang? Tambah satuan</b><div style="color:var(--muted);font-size:.88rem" data-i18n="ex_p">Rp6.500 per tusuk, tambahan untuk paket yang kamu pesan. Rasa bebas pilih.</div></div><div class="ctrl"><select aria-label="Rasa" id="exFlavor"></select><button class="add-btn" type="button" id="exAdd" data-i18n="ex_btn">+ 1 tusuk</button></div></div>
+    <p class="pack-note" data-i18n="pk_note">Berat dan protein ±, bisa sedikit berbeda per batch. Minimal order 1 paket. Kirim se-Jabodetabek, harga belum termasuk ongkir.</p>
   </div>
 </section>
 
@@ -459,10 +468,10 @@ body.has-cart .fab{bottom:90px}
     <div class="why-grid six">
       <div class="why reveal"><div class="n">🍗</div><h3 data-i18n="w1t">±33 gr per tusuk</h3><p data-i18n="w1p">Bukan sate tipis yang habis sekali gigit. Tiap tusuk berisi potongan ayam gendut dan juicy, beratnya jelas di setiap paket.</p></div>
       <div class="why reveal"><div class="n">👨‍🍳</div><h3 data-i18n="w2t">Racikan chef berpengalaman</h3><p data-i18n="w2p">Bumbu diracik chef yang pernah menjadi asisten Bu Fransisca di acara masak legendaris Indonesia.</p></div>
-      <div class="why reveal"><div class="n">💪</div><h3 data-i18n="w3t">Ramah target protein</h3><p data-i18n="w3p">Daging ayam utuh, dibakar, tanpa saus kacang. Pilih paket Newbie sampai Body Builder sesuai kebutuhanmu.</p></div>
-      <div class="why reveal"><div class="n">🔥</div><h3 data-i18n="w4t">Dibuat sesuai pesanan</h3><p data-i18n="w4p">Setiap batch disiapkan untuk pesanan yang masuk, bukan stok yang menumpuk.</p></div>
+      <div class="why reveal"><div class="n">💪</div><h3 data-i18n="w3t">30 gr protein per 100 gr</h3><p data-i18n="w3p">Dibuat dari dada ayam. Paket Body Builder saja sudah ±150 gr protein, pas untuk meal prep anak gym.</p></div>
+      <div class="why reveal"><div class="n">🔥</div><h3 data-i18n="w4t">Ayam fresh, tanpa pengawet</h3><p data-i18n="w4p">Disiapkan sesuai pesanan dari ayam fresh, tanpa bahan pengawet. Sambalnya sudah termasuk.</p></div>
       <div class="why reveal"><div class="n">🧊</div><h3 data-i18n="w5t">Vacuum-sealed, tahan 2 minggu</h3><p data-i18n="w5p">Kemasan kedap udara mengunci bumbu. Simpan di freezer -18°C dan masak kapan pun kamu mau.</p></div>
-      <div class="why reveal"><div class="n">💬</div><h3 data-i18n="w6t">Harga jelas, pesan sekali klik</h3><p data-i18n="w6p">Pilih paket di website, pesananmu langsung tersusun rapi di WhatsApp. Tinggal konfirmasi ongkir.</p></div>
+      <div class="why reveal"><div class="n">💬</div><h3 data-i18n="w6t">Harga jelas, pesan sekali klik</h3><p data-i18n="w6p">Pilih paket, boleh campur rasa, dan pesananmu langsung tersusun rapi di WhatsApp. Kirim se-Jabodetabek.</p></div>
     </div>
   </div>
 </section>
@@ -471,12 +480,12 @@ body.has-cart .fab{bottom:90px}
   <div class="wrap">
     <div class="center reveal"><span class="eyebrow" style="color:#ffc79c" data-i18n="how_eyebrow">Cara pesan</span><h2 data-i18n-html="how_h2">Pesan <em>semudah chat</em></h2><p data-i18n="how_p">Pilih paket di website, kirim ke WhatsApp, dan tim kami konfirmasi ongkir serta jadwal kirimnya.</p></div>
     <div class="steps">
-      <div class="step reveal"><h3 data-i18n="s1t">Pilih menu</h3><p data-i18n="s1p">Pilih rasa dan paket (Newbie, Gym Bro, atau Body Builder), lalu klik tambah ke pesanan.</p></div>
+      <div class="step reveal"><h3 data-i18n="s1t">Pilih menu</h3><p data-i18n="s1p">Pilih paket (Newbie, Gym Bro, atau Body Builder), satu rasa atau campur, lalu klik tambah ke pesanan.</p></div>
       <div class="step reveal"><h3 data-i18n="s2t">Kirim ke WhatsApp</h3><p data-i18n="s2p">Satu klik, rincian pesanan dan totalnya langsung terkirim ke 0878-4277-1981.</p></div>
       <div class="step reveal"><h3 data-i18n="s3t">Konfirmasi pesanan</h3><p data-i18n="s3p">Admin kami cek ulang pesanan, lalu infokan ongkir dan jadwal kirim ke alamatmu.</p></div>
       <div class="step reveal"><h3 data-i18n="s4t">Pesanan dikirim</h3><p data-i18n="s4p">Pesanan dikirim dalam kemasan vacuum-sealed, siap masuk freezer.</p></div>
     </div>
-    <div class="schedule reveal"><span class="pill" data-i18n="pill1">💰 Mulai Rp39.000 / 6 tusuk</span><span class="pill alt" data-i18n="pill2">🚚 Ongkir dikonfirmasi via WhatsApp</span></div>
+    <div class="schedule reveal"><span class="pill" data-i18n="pill1">💰 Mulai Rp39.000 / 6 tusuk</span><span class="pill alt" data-i18n="pill2">🚚 Kirim se-Jabodetabek · min. 1 paket</span></div>
   </div>
 </section>
 
@@ -549,7 +558,7 @@ body.has-cart .fab{bottom:90px}
     <div class="reveal"><span class="eyebrow">FAQ</span><h2 data-i18n-html="faq_h2">Ada <em>pertanyaan?</em></h2><p class="sub" data-i18n="faq_sub">Belum ketemu jawabannya? Langsung chat kami di WhatsApp atau DM Instagram @namufoodofficial.</p></div>
     <div class="reveal">
       <details open><summary data-i18n="q1">Berapa harganya?</summary><p data-i18n="a1">Sate Taichan Gendut, Sate Bawah Pohon, dan Sate Lilit mulai Rp39.000 untuk 6 tusuk (±200 gr). Ada juga Paket Gym Bro Rp55.000 (9 tusuk) dan Body Builder Rp94.000 (15 tusuk), plus tambahan Rp6.500 per tusuk. Harga Katsu menyusul.</p></details>
-      <details><summary data-i18n="q2">Berapa ongkirnya?</summary><p data-i18n="a2">Ongkir dihitung sesuai alamatmu. Setelah kamu kirim pesanan lewat WhatsApp, admin kami akan menginfokan ongkir dan jadwal kirimnya.</p></details>
+      <details><summary data-i18n="q2">Kirim ke mana dan berapa ongkirnya?</summary><p data-i18n="a2">Kami kirim ke seluruh Jabodetabek dengan minimal order 1 paket Reguler. Ongkir dihitung sesuai alamat, lalu ongkir, hari kirim, dan metode pembayaran dikonfirmasi admin lewat WhatsApp.</p></details>
       <details><summary data-i18n="q3">Kapan menu Sei tersedia?</summary><p data-i18n="a3">Sei sedang kami siapkan dan segera hadir. Follow Instagram @namufoodofficial supaya tidak ketinggalan kabarnya.</p></details>
       <details><summary data-i18n="q4">Bagaimana cara menyimpannya?</summary><p data-i18n="a4">Simpan di freezer (-18°C), tahan hingga 2 minggu dalam kemasan tertutup rapat. Cara defrost dan menghangatkan ada di bagian Panduan Penyimpanan &amp; Penyajian di atas.</p></details>
       <details><summary data-i18n="q5">Bisa pesan untuk acara atau hantaran?</summary><p data-i18n="a5">Bisa. Ceritakan kebutuhanmu lewat WhatsApp, nanti kami bantu atur paketnya.</p></details>
@@ -577,7 +586,7 @@ body.has-cart .fab{bottom:90px}
     <div class="form-d"><label for="fName" data-i18n="f_name">Nama</label><input id="fName" autocomplete="name">
     <label for="fAddr" data-i18n="f_addr">Alamat / area pengiriman</label><textarea id="fAddr" autocomplete="street-address"></textarea>
     <label for="fNote" data-i18n="f_note">Catatan (opsional)</label><input id="fNote" data-i18n-ph="f_note_ph"></div></div>
-  <footer><div class="tot"><span data-i18n="subtotal">Subtotal</span><span id="drTotal">Rp0</span></div><div class="tot-note" data-i18n="tot_note">Belum termasuk ongkir. Ongkir & jadwal kirim dikonfirmasi admin lewat WhatsApp.</div>
+  <footer><div class="tot"><span data-i18n="subtotal">Subtotal</span><span id="drTotal">Rp0</span></div><div class="tot-note" data-i18n="tot_note">Belum termasuk ongkir. Kirim se-Jabodetabek; ongkir, hari kirim & pembayaran dikonfirmasi admin lewat WhatsApp.</div>
   <a class="btn btn-wa" id="sendWA" href="#" target="_blank" rel="noopener"><svg class="wa-ico"><use href="#wa"/></svg><span data-i18n="send">Kirim pesanan ke WhatsApp</span></a></footer>
 </div></div>
 <a class="fab wa-link" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg style="color:#fff"><use href="#wa"/></svg></a>
@@ -585,11 +594,12 @@ body.has-cart .fab{bottom:90px}
 <script>
 const WA="6287842771981";
 const T={
- id:{from:"Mulai dari",reg_size:"6 tusuk · ±200 gr",add:"+ Tambah ke pesanan",added:"✓ Ditambahkan",
-  pk_eyebrow:"Paket Protein",pk_h2:"Buat kamu yang <em>lagi bulking</em>",pk_p:"Daging ayam utuh, potongan gendut ±33 gr per tusuk, dibakar tanpa saus kacang. Pilih ukuran sesuai target harianmu, lalu pilih rasanya.",
-  pk_pop:"Paling pas",pk1_l:"Reguler",pk1_a:"6 tusuk",pk1_b:"±200 gr daging ayam",pk1_c:"Pas untuk 1 kali makan",pk2_l:"Medium",pk2_a:"9 tusuk",pk2_b:"±300 gr daging ayam",pk2_c:"Hemat Rp3.500 dibanding satuan",pk3_l:"Large",pk3_a:"15 tusuk",pk3_b:"±500 gr daging ayam",pk3_c:"Stok meal prep beberapa hari",
-  ex_t:"Kurang nendang? Tambah satuan",ex_p:"Rp6.500 per tusuk, rasa bebas pilih.",ex_btn:"+ 1 tusuk",pk_note:"Berat ±, bisa sedikit berbeda per batch. Harga belum termasuk ongkir.",
-  cb_btn:"Lihat pesanan",dr_t:"Pesanan kamu",f_name:"Nama",f_addr:"Alamat / area pengiriman",f_note:"Catatan (opsional)",f_note_ph:"Misal: kirim hari Sabtu",subtotal:"Subtotal",tot_note:"Belum termasuk ongkir. Ongkir & jadwal kirim dikonfirmasi admin lewat WhatsApp.",send:"Kirim pesanan ke WhatsApp",
+ id:{mix:"Campur rasa",mix_hint:"Atur isi {n} tusuk:",mix_bad:"Total harus {n} tusuk (sekarang {m})",ex_need:"Pilih minimal 1 paket dulu, tambahan satuan hanya untuk melengkapi paket.",min_order:"Minimal order 1 paket. Tambahkan paket dulu ya.",
+  from:"Mulai dari",reg_size:"6 tusuk · ±200 gr",add:"+ Tambah ke pesanan",added:"✓ Ditambahkan",
+  pk_eyebrow:"Paket Protein",pk_h2:"Buat kamu yang <em>lagi bulking</em>",pk_p:"Dada ayam fresh tanpa pengawet, ±30 gr protein per 100 gr, potongan gendut ±33 gr per tusuk. Pilih ukuran sesuai target harianmu, satu rasa atau campur. Sambal sudah termasuk.",
+  pk_pop:"Paling pas",pk1_l:"Reguler",pk1_a:"6 tusuk",pk1_b:"±200 gr daging ayam",pk1_p:"±60 gr protein",pk1_c:"Pas untuk 1 kali makan",pk2_l:"Medium",pk2_a:"9 tusuk",pk2_b:"±300 gr daging ayam",pk2_p:"±90 gr protein",pk2_c:"Hemat Rp3.500 dibanding satuan",pk3_l:"Large",pk3_p:"±150 gr protein",pk3_a:"15 tusuk",pk3_b:"±500 gr daging ayam",pk3_c:"Stok meal prep beberapa hari",
+  ex_t:"Kurang nendang? Tambah satuan",ex_p:"Rp6.500 per tusuk, tambahan untuk paket yang kamu pesan. Rasa bebas pilih.",ex_btn:"+ 1 tusuk",pk_note:"Berat dan protein ±, bisa sedikit berbeda per batch. Minimal order 1 paket. Kirim se-Jabodetabek, harga belum termasuk ongkir.",
+  cb_btn:"Lihat pesanan",dr_t:"Pesanan kamu",f_name:"Nama",f_addr:"Alamat / area pengiriman",f_note:"Catatan (opsional)",f_note_ph:"Misal: kirim hari Sabtu",subtotal:"Subtotal",tot_note:"Belum termasuk ongkir. Kirim se-Jabodetabek; ongkir, hari kirim & pembayaran dikonfirmasi admin lewat WhatsApp.",send:"Kirim pesanan ke WhatsApp",
   empty:"Belum ada pesanan. Pilih paket di menu dulu ya.",items:"tusuk",pack:"Paket",extra:"Tambahan satuan",
   o_hi:"Halo Namufood, saya mau pesan:",o_sub:"Subtotal",o_ong:"(belum termasuk ongkir)",o_name:"Nama",o_addr:"Alamat",o_note:"Catatan",o_end:"Mohon info ongkir dan konfirmasi pesanannya ya 🙏",
   nav_story:"Cerita",nav_menu:"Menu",nav_pack:"Paket Protein",nav_vid:"Kisah Taichan",nav_how:"Cara Pesan",nav_guide:"Penyajian",cta_short:"Pesan",badge:"Namu Sate House · Spesialis Sate Taichan",
@@ -610,26 +620,27 @@ const T={
   vid_eyebrow:"Kisah Sate Taichan",vid_h2:"Sate kok <em>pucat?</em> Justru itu rahasianya.",
   vid_p:"Tonton cerita singkat asal-usul sate taichan, sate putih tanpa bumbu kacang yang lahir di Senayan, Jakarta. Versi Namu kami buat lebih gendut dan juicy.",
   why_eyebrow:"Kenapa Namufood",why_h2:"Gendut beneran, <em>bukan cuma nama</em>",why_p:"Enam alasan kenapa sekali coba, kamu bakal balik lagi.",
-  w1t:"±33 gr per tusuk",w1p:"Bukan sate tipis yang habis sekali gigit. Tiap tusuk berisi potongan ayam gendut dan juicy, beratnya jelas di setiap paket.",w2t:"Racikan chef berpengalaman",w2p:"Bumbu diracik chef yang pernah menjadi asisten Bu Fransisca di acara masak legendaris Indonesia.",w3t:"Ramah target protein",w3p:"Daging ayam utuh, dibakar, tanpa saus kacang. Pilih paket Newbie sampai Body Builder sesuai kebutuhanmu.",w4t:"Dibuat sesuai pesanan",w4p:"Setiap batch disiapkan untuk pesanan yang masuk, bukan stok yang menumpuk.",w5t:"Vacuum-sealed, tahan 2 minggu",w5p:"Kemasan kedap udara mengunci bumbu. Simpan di freezer -18°C dan masak kapan pun kamu mau.",w6t:"Harga jelas, pesan sekali klik",w6p:"Pilih paket di website, pesananmu langsung tersusun rapi di WhatsApp. Tinggal konfirmasi ongkir.",
+  w1t:"±33 gr per tusuk",w1p:"Bukan sate tipis yang habis sekali gigit. Tiap tusuk berisi potongan ayam gendut dan juicy, beratnya jelas di setiap paket.",w2t:"Racikan chef berpengalaman",w2p:"Bumbu diracik chef yang pernah menjadi asisten Bu Fransisca di acara masak legendaris Indonesia.",w3t:"30 gr protein per 100 gr",w3p:"Dibuat dari dada ayam. Paket Body Builder saja sudah ±150 gr protein, pas untuk meal prep anak gym.",w4t:"Ayam fresh, tanpa pengawet",w4p:"Disiapkan sesuai pesanan dari ayam fresh, tanpa bahan pengawet. Sambalnya sudah termasuk.",w5t:"Vacuum-sealed, tahan 2 minggu",w5p:"Kemasan kedap udara mengunci bumbu. Simpan di freezer -18°C dan masak kapan pun kamu mau.",w6t:"Harga jelas, pesan sekali klik",w6p:"Pilih paket, boleh campur rasa, dan pesananmu langsung tersusun rapi di WhatsApp. Kirim se-Jabodetabek.",
   how_eyebrow:"Cara pesan",how_h2:"Pesan <em>semudah chat</em>",how_p:"Pilih paket di website, kirim ke WhatsApp, dan tim kami konfirmasi ongkir serta jadwal kirimnya.",
-  s1t:"Pilih menu",s1p:"Pilih rasa dan paket (Newbie, Gym Bro, atau Body Builder), lalu klik tambah ke pesanan.",s2t:"Kirim ke WhatsApp",s2p:"Satu klik, rincian pesanan dan totalnya langsung terkirim ke 0878-4277-1981.",
+  s1t:"Pilih menu",s1p:"Pilih paket (Newbie, Gym Bro, atau Body Builder), satu rasa atau campur, lalu klik tambah ke pesanan.",s2t:"Kirim ke WhatsApp",s2p:"Satu klik, rincian pesanan dan totalnya langsung terkirim ke 0878-4277-1981.",
   s3t:"Konfirmasi pesanan",s3p:"Admin kami cek ulang pesanan, lalu infokan ongkir dan jadwal kirim ke alamatmu.",s4t:"Pesanan dikirim",s4p:"Pesanan dikirim dalam kemasan vacuum-sealed, siap masuk freezer.",
-  pill1:"💰 Mulai Rp39.000 / 6 tusuk",pill2:"🚚 Ongkir dikonfirmasi via WhatsApp",
+  pill1:"💰 Mulai Rp39.000 / 6 tusuk",pill2:"🚚 Kirim se-Jabodetabek · min. 1 paket",
   gal_eyebrow:"Dari dapur kami",gal_h2:"Dikemas rapi, <em>sampai dengan aman</em>",cap1:"Satu paket, banyak pilihan",cap3:"Siap jadi hantaran",cap4:"Vacuum-sealed per menu",
   faq_h2:"Ada <em>pertanyaan?</em>",faq_sub:"Belum ketemu jawabannya? Langsung chat kami di WhatsApp atau DM Instagram @namufoodofficial.",
   q1:"Berapa harganya?",a1:"Sate Taichan Gendut, Sate Bawah Pohon, dan Sate Lilit mulai Rp39.000 untuk 6 tusuk (±200 gr). Ada juga Paket Gym Bro Rp55.000 (9 tusuk) dan Body Builder Rp94.000 (15 tusuk), plus tambahan Rp6.500 per tusuk. Harga Katsu menyusul.",
-  q2:"Berapa ongkirnya?",a2:"Ongkir dihitung sesuai alamatmu. Setelah kamu kirim pesanan lewat WhatsApp, admin kami akan menginfokan ongkir dan jadwal kirimnya.",
+  q2:"Kirim ke mana dan berapa ongkirnya?",a2:"Kami kirim ke seluruh Jabodetabek dengan minimal order 1 paket Reguler. Ongkir dihitung sesuai alamat, lalu ongkir, hari kirim, dan metode pembayaran dikonfirmasi admin lewat WhatsApp.",
   q3:"Kapan menu Sei tersedia?",a3:"Sei sedang kami siapkan dan segera hadir. Follow Instagram @namufoodofficial supaya tidak ketinggalan kabarnya.",
   q4:"Bagaimana cara menyimpannya?",a4:"Simpan di freezer (-18°C), tahan hingga 2 minggu dalam kemasan tertutup rapat. Cara defrost dan menghangatkan ada di bagian Panduan Penyimpanan & Penyajian di atas.",
   q5:"Bisa pesan untuk acara atau hantaran?",a5:"Bisa. Ceritakan kebutuhanmu lewat WhatsApp, nanti kami bantu atur paketnya.",
   cta_h2:"Jadilah <em>tamu</em> pertama kami.",cta_p:"Cobain Sate Taichan Gendut dari Namufood. Chat kami di WhatsApp, dan follow Instagram untuk update menu terbaru.",foot:"Namu Sate House · Spesialis Sate Taichan Gendut",
   wa_msg:"Halo Namufood, saya mau pesan Sate Taichan Gendut dari Namufood 🙏",wa_item:"Halo Namufood, saya mau tanya harga & paket {item} dari Namufood 🙏",
   title:"Namufood — Spesialis Sate Taichan Gendut | Namu Sate House"},
- en:{from:"Starting at",reg_size:"6 skewers · ±200 g",add:"+ Add to order",added:"✓ Added",
-  pk_eyebrow:"Protein Packs",pk_h2:"Made for your <em>bulking season</em>",pk_p:"Whole chicken meat, chunky ±33 g skewers, grilled with no peanut sauce. Pick the size that fits your daily goal, then pick the flavour.",
-  pk_pop:"Best fit",pk1_l:"Regular",pk1_a:"6 skewers",pk1_b:"±200 g chicken",pk1_c:"Right for one meal",pk2_l:"Medium",pk2_a:"9 skewers",pk2_b:"±300 g chicken",pk2_c:"Save Rp3,500 vs single skewers",pk3_l:"Large",pk3_a:"15 skewers",pk3_b:"±500 g chicken",pk3_c:"Meal-prep stock for a few days",
-  ex_t:"Need more? Add single skewers",ex_p:"Rp6,500 per skewer, any flavour.",ex_btn:"+ 1 skewer",pk_note:"Weights are approximate and may vary slightly per batch. Prices exclude delivery.",
-  cb_btn:"View order",dr_t:"Your order",f_name:"Name",f_addr:"Delivery address / area",f_note:"Note (optional)",f_note_ph:"e.g. deliver on Saturday",subtotal:"Subtotal",tot_note:"Delivery not included. Our admin confirms the fee and schedule on WhatsApp.",send:"Send order to WhatsApp",
+ en:{mix:"Mix flavours",mix_hint:"Split your {n} skewers:",mix_bad:"Total must be {n} skewers (now {m})",ex_need:"Add at least 1 pack first; single skewers are add-ons to a pack.",min_order:"Minimum order is 1 pack. Please add a pack first.",
+  from:"Starting at",reg_size:"6 skewers · ±200 g",add:"+ Add to order",added:"✓ Added",
+  pk_eyebrow:"Protein Packs",pk_h2:"Made for your <em>bulking season</em>",pk_p:"Fresh chicken breast with no preservatives, ±30 g protein per 100 g, chunky ±33 g skewers. Pick the size that fits your daily goal, one flavour or mixed. Sambal included.",
+  pk_pop:"Best fit",pk1_l:"Regular",pk1_a:"6 skewers",pk1_b:"±200 g chicken",pk1_p:"±60 g protein",pk1_c:"Right for one meal",pk2_l:"Medium",pk2_a:"9 skewers",pk2_b:"±300 g chicken",pk2_p:"±90 g protein",pk2_c:"Save Rp3,500 vs single skewers",pk3_l:"Large",pk3_p:"±150 g protein",pk3_a:"15 skewers",pk3_b:"±500 g chicken",pk3_c:"Meal-prep stock for a few days",
+  ex_t:"Need more? Add single skewers",ex_p:"Rp6,500 per skewer, added on top of your pack. Any flavour.",ex_btn:"+ 1 skewer",pk_note:"Weight and protein are approximate and may vary slightly per batch. Minimum order 1 pack. We deliver across Jabodetabek; prices exclude delivery.",
+  cb_btn:"View order",dr_t:"Your order",f_name:"Name",f_addr:"Delivery address / area",f_note:"Note (optional)",f_note_ph:"e.g. deliver on Saturday",subtotal:"Subtotal",tot_note:"Delivery not included. Jabodetabek only; our admin confirms fee, day and payment on WhatsApp.",send:"Send order to WhatsApp",
   empty:"No items yet. Pick a pack from the menu first.",items:"skewers",pack:"Pack",extra:"Extra skewers",
   o_hi:"Hi Namufood, I'd like to order:",o_sub:"Subtotal",o_ong:"(delivery not included)",o_name:"Name",o_addr:"Address",o_note:"Note",o_end:"Please let me know the delivery fee and confirm my order 🙏",
   nav_story:"Our Story",nav_menu:"Menu",nav_pack:"Protein Packs",nav_vid:"Taichan Story",nav_how:"How to Order",nav_guide:"Serving",cta_short:"Order",badge:"Namu Sate House · Sate Taichan Specialist",
@@ -650,15 +661,15 @@ const T={
   vid_eyebrow:"The Taichan Story",vid_h2:"Pale satay? <em>That's the secret.</em>",
   vid_p:"Watch the short story of sate taichan, the white satay without peanut sauce that was born in Senayan, Jakarta. Namu's version is chunkier and juicier.",
   why_eyebrow:"Why Namufood",why_h2:"Truly chunky, <em>not just a name</em>",why_p:"Six reasons you will come back after the first bite.",
-  w1t:"±33 g per skewer",w1p:"Not the thin kind that disappears in one bite. Every skewer is a chunky, juicy piece of chicken, with the weight stated on every pack.",w2t:"An experienced chef's recipe",w2p:"Seasoned by a chef who assisted Bu Fransisca on one of Indonesia's legendary cooking shows.",w3t:"Protein-goal friendly",w3p:"Whole chicken meat, grilled, no peanut sauce. Pick from Newbie to Body Builder to match your needs.",w4t:"Made to order",w4p:"Each batch is prepared for the orders that come in, not left sitting as stock.",w5t:"Vacuum-sealed, keeps 2 weeks",w5p:"Airtight packaging locks in the seasoning. Keep it at -18°C and cook whenever you like.",w6t:"Clear prices, one-tap ordering",w6p:"Pick your pack on the site and your order lands neatly in WhatsApp. Just confirm the delivery fee.",
+  w1t:"±33 g per skewer",w1p:"Not the thin kind that disappears in one bite. Every skewer is a chunky, juicy piece of chicken, with the weight stated on every pack.",w2t:"An experienced chef's recipe",w2p:"Seasoned by a chef who assisted Bu Fransisca on one of Indonesia's legendary cooking shows.",w3t:"30 g protein per 100 g",w3p:"Made from chicken breast. The Body Builder pack alone carries ±150 g protein, ideal for gym meal prep.",w4t:"Fresh chicken, no preservatives",w4p:"Prepared to order from fresh chicken with no preservatives. Sambal is included.",w5t:"Vacuum-sealed, keeps 2 weeks",w5p:"Airtight packaging locks in the seasoning. Keep it at -18°C and cook whenever you like.",w6t:"Clear prices, one-tap ordering",w6p:"Pick your pack, mix flavours if you like, and your order lands neatly in WhatsApp. Delivery across Jabodetabek.",
   how_eyebrow:"How to order",how_h2:"Ordering is <em>as easy as a chat</em>",how_p:"Pick your pack on the website, send it to WhatsApp, and our team confirms delivery fee and schedule.",
   s1t:"Pick your menu",s1p:"Choose a flavour and a pack (Newbie, Gym Bro or Body Builder), then add it to your order.",s2t:"Send to WhatsApp",s2p:"One tap sends your order details and total to 0878-4277-1981.",
   s3t:"Confirm your order",s3p:"Our admin double-checks your order and confirms the delivery fee and schedule.",s4t:"Order delivered",s4p:"Your order arrives vacuum-sealed, ready for the freezer.",
-  pill1:"💰 From Rp39,000 / 6 skewers",pill2:"🚚 Delivery fee confirmed on WhatsApp",
+  pill1:"💰 From Rp39,000 / 6 skewers",pill2:"🚚 Jabodetabek delivery · min. 1 pack",
   gal_eyebrow:"From our kitchen",gal_h2:"Packed with care, <em>delivered safely</em>",cap1:"One bundle, plenty of choice",cap3:"Gift-ready",cap4:"Vacuum-sealed per item",
   faq_h2:"Got <em>questions?</em>",faq_sub:"Can't find your answer? Chat with us on WhatsApp or DM us on Instagram @namufoodofficial.",
   q1:"How much does it cost?",a1:"Sate Taichan Gendut, Sate Bawah Pohon and Sate Lilit start at Rp39,000 for 6 skewers (±200 g). There is also the Gym Bro pack at Rp55,000 (9 skewers) and Body Builder at Rp94,000 (15 skewers), plus Rp6,500 per extra skewer. Katsu pricing coming soon.",
-  q2:"How much is delivery?",a2:"The delivery fee depends on your address. After you send your order on WhatsApp, our admin will confirm the fee and delivery schedule.",
+  q2:"Where do you deliver and how much?",a2:"We deliver across Jabodetabek with a minimum order of 1 Regular pack. The fee depends on your address, and our admin confirms the fee, delivery day and payment method on WhatsApp.",
   q3:"When will Sei be available?",a3:"Sei is in the works and coming soon. Follow @namufoodofficial on Instagram so you don't miss it.",
   q4:"How should I store it?",a4:"Keep it in the freezer (-18°C) for up to 2 weeks in its sealed pack. Defrosting and reheating steps are in the Storage & Serving Guide above.",
   q5:"Can I order for events or gifts?",a5:"Absolutely. Tell us what you need on WhatsApp and we'll help put a package together.",
@@ -686,15 +697,18 @@ const FLAVORS=["Sate Taichan Gendut","Sate Bawah Pohon","Sate Lilit"];
 const PACKS={s:{name:"Newbie",pcs:6,gr:200,price:39000},m:{name:"Gym Bro",pcs:9,gr:300,price:55000},l:{name:"Body Builder",pcs:15,gr:500,price:94000}};
 const EXTRA=6500;
 const rp=n=>"Rp"+n.toLocaleString("id-ID");
-let cart=[];try{cart=JSON.parse(localStorage.getItem("namu-cart")||"[]").filter(l=>FLAVORS.includes(l.f)&&(l.p==="x"||PACKS[l.p])&&l.q>0)}catch(e){cart=[]}
+const MIXKEY="mix";
+let cart=[];try{cart=JSON.parse(localStorage.getItem("namu-cart")||"[]").filter(l=>(FLAVORS.includes(l.f)||(l.f===MIXKEY&&l.mix))&&(l.p==="x"||PACKS[l.p])&&l.q>0)}catch(e){cart=[]}
+const hasPack=()=>cart.some(l=>l.p!=="x");
 const saveCart=()=>{try{localStorage.setItem("namu-cart",JSON.stringify(cart))}catch(e){}};
 const unit=l=>l.p==="x"?EXTRA:PACKS[l.p].price;
 const total=()=>cart.reduce((a,l)=>a+unit(l)*l.q,0);
-function addToCart(f,p,btn){
-  const ex=cart.find(l=>l.f===f&&l.p===p);ex?ex.q++:cart.push({f,p,q:1});saveCart();renderCart();
+function addToCart(f,p,btn,mix){
+  const mk=mix?JSON.stringify(mix):"";const ex=cart.find(l=>l.f===f&&l.p===p&&JSON.stringify(l.mix||"")===JSON.stringify(mk?mix:""));ex?ex.q++:cart.push(mix?{f,p,q:1,mix}:{f,p,q:1});saveCart();renderCart();
   if(btn){const d=T[LANG];btn.classList.add("done");btn.textContent=d.added;clearTimeout(btn._t);btn._t=setTimeout(()=>{btn.classList.remove("done");btn.textContent=btn.dataset.i18n==="ex_btn"?d.ex_btn:d.add},1200)}
 }
-function lineLabel(l){const d=T[LANG];return l.p==="x"?{t:l.f,s:d.extra+" · "+rp(EXTRA)+"/"+(LANG==="id"?"tusuk":"skewer")}:{t:l.f,s:d.pack+" "+PACKS[l.p].name+" · "+PACKS[l.p].pcs+" "+d.items+" · ±"+PACKS[l.p].gr+(LANG==="id"?" gr":" g")}}
+const mixText=m=>FLAVORS.filter(f=>m[f]>0).map(f=>m[f]+" "+f.replace("Sate ","")).join(" + ");
+function lineLabel(l){const d=T[LANG];if(l.f===MIXKEY)return{t:d.pack+" "+PACKS[l.p].name+" ("+d.mix+")",s:mixText(l.mix)+" · ±"+PACKS[l.p].gr+(LANG==="id"?" gr":" g")};return l.p==="x"?{t:l.f,s:d.extra+" · "+rp(EXTRA)+"/"+(LANG==="id"?"tusuk":"skewer")}:{t:l.f,s:d.pack+" "+PACKS[l.p].name+" · "+PACKS[l.p].pcs+" "+d.items+" · ±"+PACKS[l.p].gr+(LANG==="id"?" gr":" g")}}
 function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
 function renderCart(){
   const d=T[LANG],n=cart.reduce((a,l)=>a+l.q,0),box=document.getElementById("lines");
@@ -703,12 +717,12 @@ function renderCart(){
   document.getElementById("cbTotal").textContent=rp(total())+" · "+(LANG==="id"?"belum ongkir":"excl. delivery");
   document.getElementById("drTotal").textContent=rp(total());
   box.replaceChildren();
-  if(!cart.length){box.appendChild(el("p","empty",d.empty))}
+  if(!cart.length){box.appendChild(el("p","empty",d.empty))}else if(!hasPack()){box.appendChild(el("p","warn",d.min_order))}
   cart.forEach((l,i)=>{const r=el("div","line"),info=el("div","info"),lb=lineLabel(l);info.append(el("b",null,lb.t),el("span",null,lb.s));
     const q=el("div","qty"),mi=el("button",null,"−"),pl=el("button",null,"+");mi.type=pl.type="button";mi.setAttribute("aria-label","Kurangi");pl.setAttribute("aria-label","Tambah");
     mi.addEventListener("click",()=>{l.q--;if(l.q<1)cart.splice(i,1);saveCart();renderCart()});pl.addEventListener("click",()=>{l.q++;saveCart();renderCart()});
     q.append(mi,el("span",null,l.q),pl);r.append(info,q,el("span","lp",rp(unit(l)*l.q)));box.appendChild(r)});
-  const s=document.getElementById("sendWA");s.setAttribute("aria-disabled",cart.length?"false":"true");s.href=waURL(orderText());
+  const s=document.getElementById("sendWA");s.setAttribute("aria-disabled",hasPack()?"false":"true");s.href=waURL(orderText());
 }
 function orderText(){
   const d=T[LANG],v=id=>document.getElementById(id).value.trim();
@@ -723,11 +737,22 @@ function buildPickers(){
   document.querySelectorAll(".picker").forEach(pk=>{const box=pk.querySelector(".sizes"),cur=pk.dataset.sel||"s";box.replaceChildren();
     Object.entries(PACKS).forEach(([k,P])=>{const b=el("button");b.type="button";b.setAttribute("aria-pressed",k===cur);b.append(el("b",null,P.name),el("span",null,P.pcs+" "+(LANG==="id"?"tsk":"pcs")+" · "+rp(P.price).replace("Rp","")));
       b.addEventListener("click",()=>{pk.dataset.sel=k;box.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b))});box.appendChild(b)})});
-  document.querySelectorAll(".pack select,#exFlavor").forEach(sel=>{const v=sel.value;sel.replaceChildren();FLAVORS.forEach(f=>{const o=el("option",null,f);o.value=f;sel.appendChild(o)});if(v)sel.value=v});
+  document.querySelectorAll(".pack select,#exFlavor").forEach(sel=>{const v=sel.value;sel.replaceChildren();FLAVORS.forEach(f=>{const o=el("option",null,f);o.value=f;sel.appendChild(o)});if(sel.id!=="exFlavor"){const o=el("option",null,"🔀 "+T[LANG].mix);o.value=MIXKEY;sel.appendChild(o)}if(v)sel.value=v});
+  document.querySelectorAll(".pack").forEach(pk=>{if(typeof renderMixer==="function")renderMixer(pk)});
 }
 document.querySelectorAll(".picker .add-btn").forEach(b=>b.addEventListener("click",()=>{const pk=b.closest(".picker");addToCart(pk.dataset.item,pk.dataset.sel||"s",b)}));
-document.querySelectorAll(".pack .add-btn").forEach(b=>b.addEventListener("click",()=>{const pk=b.closest(".pack");addToCart(pk.querySelector("select").value,pk.dataset.pack,b)}));
-document.getElementById("exAdd").addEventListener("click",e=>addToCart(document.getElementById("exFlavor").value,"x",e.currentTarget));
+function mixState(pk){const n=PACKS[pk.dataset.pack].pcs;if(!pk._mix){const base=Math.floor(n/3);pk._mix={};FLAVORS.forEach((f,i)=>pk._mix[f]=base+(i<n-base*3?1:0))}return pk._mix}
+function renderMixer(pk){const d=T[LANG],mx=pk.querySelector(".mixer"),on=pk.querySelector("select").value===MIXKEY;mx.hidden=!on;if(!on)return;
+  const n=PACKS[pk.dataset.pack].pcs,m=mixState(pk),sum=FLAVORS.reduce((a,f)=>a+m[f],0);mx.replaceChildren(el("div","mh",d.mix_hint.replace("{n}",n)));
+  FLAVORS.forEach(f=>{const r=el("div","mr"),q=el("div","qty"),mi=el("button",null,"−"),pl=el("button",null,"+");mi.type=pl.type="button";
+    mi.addEventListener("click",()=>{if(m[f]>0){m[f]--;renderMixer(pk)}});pl.addEventListener("click",()=>{if(sum<n){m[f]++;renderMixer(pk)}});
+    q.append(mi,el("span",null,m[f]),pl);r.append(el("span",null,f),q);mx.appendChild(r)});
+  if(sum!==n)mx.appendChild(el("div","bad",d.mix_bad.replace("{n}",n).replace("{m}",sum)));
+  pk.querySelector(".add-btn").disabled=sum!==n;pk.querySelector(".add-btn").style.opacity=sum!==n?.5:1}
+document.querySelectorAll(".pack select").forEach(sel=>sel.addEventListener("change",()=>{const pk=sel.closest(".pack");const b=pk.querySelector(".add-btn");b.disabled=false;b.style.opacity=1;renderMixer(pk)}));
+document.querySelectorAll(".pack .add-btn").forEach(b=>b.addEventListener("click",()=>{const pk=b.closest(".pack"),v=pk.querySelector("select").value;
+  if(v===MIXKEY){const m=Object.assign({},mixState(pk));if(FLAVORS.filter(f=>m[f]>0).length===1){addToCart(FLAVORS.find(f=>m[f]>0),pk.dataset.pack,b)}else addToCart(MIXKEY,pk.dataset.pack,b,m)}else addToCart(v,pk.dataset.pack,b)}));
+document.getElementById("exAdd").addEventListener("click",e=>{const box=document.querySelector(".extra");let h=box.querySelector(".hint");if(!hasPack()){if(!h){h=el("div","hint");box.appendChild(h)}h.textContent=T[LANG].ex_need;return}if(h)h.remove();addToCart(document.getElementById("exFlavor").value,"x",e.currentTarget)});
 const drawer=document.getElementById("drawer");
 document.getElementById("cbOpen").addEventListener("click",()=>{drawer.classList.add("open");renderCart()});
 drawer.querySelectorAll("[data-close]").forEach(x=>x.addEventListener("click",()=>drawer.classList.remove("open")));
