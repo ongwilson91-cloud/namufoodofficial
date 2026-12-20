@@ -348,7 +348,7 @@ body.has-cart .fab{bottom:90px}
       <div class="lang" role="group" aria-label="Language">
         <button data-lang="id" class="on">ID</button><button data-lang="en">EN</button>
       </div>
-      <a class="btn btn-wa wa-link" href="#" target="_blank" rel="noopener"><svg class="wa-ico"><use href="#wa"/></svg><span data-i18n="cta_short">Pesan</span></a>
+      <a class="btn btn-wa order-link" href="#menu"><svg class="wa-ico"><use href="#wa"/></svg><span data-i18n="cta_short">Pesan</span></a>
     </div>
   </div>
 </header>
@@ -361,7 +361,7 @@ body.has-cart .fab{bottom:90px}
     <h1 data-i18n-html="hero_h1">Sate Taichan <em>Gendut</em>, andalan Namufood.</h1>
     <p class="lead" data-i18n="hero_lead">Potongan ayam gendut dan juicy dengan racikan khusus chef kami, gurih tanpa bumbu kacang, paling nikmat dicocol sambal pedas dan perasan jeruk nipis. Dibuat rumahan dan dikemas vacuum-sealed.</p>
     <div class="hero-cta">
-      <a class="btn btn-wa wa-link" href="#" target="_blank" rel="noopener"><svg class="wa-ico"><use href="#wa"/></svg><span data-i18n="cta_main">Pesan via WhatsApp</span></a>
+      <a class="btn btn-wa order-link" href="#menu"><svg class="wa-ico"><use href="#wa"/></svg><span data-i18n="cta_main">Pilih Menu & Pesan</span></a>
       <a class="btn btn-ghost" href="#menu" data-i18n="cta_menu">Lihat Menu →</a>
     </div>
     <div class="hero-meta">
@@ -457,7 +457,7 @@ body.has-cart .fab{bottom:90px}
       <span class="eyebrow" data-i18n="vid_eyebrow">Kisah Sate Taichan</span>
       <h2 data-i18n-html="vid_h2">Sate kok <em>pucat?</em> Justru itu rahasianya.</h2>
       <p data-i18n="vid_p">Tonton cerita singkat asal-usul sate taichan, sate putih tanpa bumbu kacang yang lahir di Senayan, Jakarta. Versi Namu kami buat lebih gendut dan juicy.</p>
-      <a class="btn btn-wa wa-link" href="#" target="_blank" rel="noopener"><svg class="wa-ico"><use href="#wa"/></svg><span data-i18n="cta_main">Pesan via WhatsApp</span></a>
+      <a class="btn btn-wa order-link" href="#menu"><svg class="wa-ico"><use href="#wa"/></svg><span data-i18n="cta_main">Pilih Menu & Pesan</span></a>
     </div>
     <div class="reveal"><video controls playsinline preload="metadata" poster="assets/taichan-story-poster.jpg"><source src="assets/taichan-story.mp4" type="video/mp4"></video></div>
   </div>
@@ -572,7 +572,7 @@ body.has-cart .fab{bottom:90px}
     <img class="logo" src="assets/logo-namu-white.png" alt="Namu Food Official">
     <h2 data-i18n-html="cta_h2">Jadilah <em>tamu</em> pertama kami.</h2>
     <p data-i18n="cta_p">Cobain Sate Taichan Gendut dari Namufood. Chat kami di WhatsApp, dan follow Instagram untuk update menu terbaru.</p>
-    <div class="actions"><a class="btn btn-wa wa-link" href="#" target="_blank" rel="noopener"><svg class="wa-ico"><use href="#wa"/></svg><span data-i18n="cta_main">Pesan via WhatsApp</span></a>
+    <div class="actions"><a class="btn btn-wa order-link" href="#menu"><svg class="wa-ico"><use href="#wa"/></svg><span data-i18n="cta_main">Pilih Menu & Pesan</span></a>
     <a class="btn btn-ig" href="https://www.instagram.com/namufoodofficial/" target="_blank" rel="noopener"><svg class="ig-ico"><use href="#ig"/></svg><span>@namufoodofficial</span></a></div>
     <div class="contact">WhatsApp Official Namufood: 0878-4277-1981</div>
   </div>
@@ -583,11 +583,13 @@ body.has-cart .fab{bottom:90px}
 <div class="cartbar" id="cartbar" aria-live="polite"><div class="sum"><span id="cbCount">0 item</span><small id="cbTotal">Rp0</small></div><button type="button" id="cbOpen" data-i18n="cb_btn">Lihat pesanan</button></div>
 <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drTitle"><div class="bg" data-close></div><div class="panel-d">
   <header><h3 id="drTitle" data-i18n="dr_t">Pesanan kamu</h3><button class="x" type="button" data-close aria-label="Tutup">×</button></header>
-  <div class="body"><div id="lines"></div></div>
+  <div class="body"><div id="lines"></div>
+    <div class="form-d"><label for="fName" data-i18n="f_name">Nama</label><input id="fName" autocomplete="name">
+    <label for="fAddr" data-i18n="f_addr">Alamat / area pengiriman</label><textarea id="fAddr" autocomplete="street-address"></textarea>
+    <label for="fNote" data-i18n="f_note">Catatan (opsional)</label><input id="fNote" data-i18n-ph="f_note_ph"></div></div>
   <footer><div class="tot"><span data-i18n="subtotal">Subtotal</span><span id="drTotal">Rp0</span></div><div class="tot-note" data-i18n="tot_note">Belum termasuk ongkir. Kirim se-Jabodetabek; ongkir, hari kirim & pembayaran dikonfirmasi admin lewat WhatsApp.</div>
   <a class="btn btn-wa" id="sendWA" href="#" target="_blank" rel="noopener"><svg class="wa-ico"><use href="#wa"/></svg><span data-i18n="send">Kirim pesanan ke WhatsApp</span></a></footer>
 </div></div>
-<a class="fab wa-link" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg style="color:#fff"><use href="#wa"/></svg></a>
 
 <script>
 const WA="6287842771981";
@@ -603,7 +605,7 @@ const T={
   nav_story:"Cerita",nav_menu:"Menu",nav_pack:"Paket Protein",nav_vid:"Kisah Taichan",nav_how:"Cara Pesan",nav_guide:"Penyajian",cta_short:"Pesan",badge:"Namu Sate House · Spesialis Sate Taichan",
   hero_h1:"Sate Taichan <em>Gendut</em>, andalan Namufood.",
   hero_lead:"Potongan ayam gendut dan juicy dengan racikan khusus chef kami, gurih tanpa bumbu kacang, paling nikmat dicocol sambal pedas dan perasan jeruk nipis. Dibuat rumahan dan dikemas vacuum-sealed.",
-  cta_main:"Pesan via WhatsApp",cta_menu:"Lihat Menu →",meta1b:"Taichan Gendut",meta1:"Menu spesialis",meta2:"Rasa tetap terjaga",meta3b:"Mulai Rp39rb",meta3:"6 tusuk · ±200 gr",
+  cta_main:"Pilih Menu & Pesan",cta_menu:"Lihat Menu →",meta1b:"Taichan Gendut",meta1:"Menu spesialis",meta2:"Rasa tetap terjaga",meta3b:"Mulai Rp39rb",meta3:"6 tusuk · ±200 gr",
   mq:["Sate Taichan Gendut","Spesialis Taichan","Sate Bawah Pohon","Sate Lilit","Katsu","Sei · Coming Soon","Vacuum-Sealed","@namufoodofficial"],
   story_eyebrow:"Cerita kami",story_h2:"Setiap pesanan, kami sambut seperti <em>tamu</em>.",word_small:"menyambut tamu dengan hangat",
   story_p1:"Nama Namu diambil dari kata \"bertamu\". Buat kami, menjamu tamu artinya menyajikan yang terbaik: makanan yang dimasak dengan teliti, bumbu yang tidak setengah-setengah, dan rasa yang bikin orang ingin datang lagi.",
@@ -644,7 +646,7 @@ const T={
   nav_story:"Our Story",nav_menu:"Menu",nav_pack:"Protein Packs",nav_vid:"Taichan Story",nav_how:"How to Order",nav_guide:"Serving",cta_short:"Order",badge:"Namu Sate House · Sate Taichan Specialist",
   hero_h1:"Sate Taichan <em>Gendut</em>, the pride of Namufood.",
   hero_lead:"Chunky, juicy chicken skewers in our chef's special marinade, savoury without peanut sauce, best dipped in fiery sambal with a squeeze of lime. Homemade and vacuum-sealed.",
-  cta_main:"Order on WhatsApp",cta_menu:"See the Menu →",meta1b:"Taichan Gendut",meta1:"Our specialty",meta2:"Flavour locked in",meta3b:"From Rp39k",meta3:"6 skewers · ±200 g",
+  cta_main:"Choose & Order",cta_menu:"See the Menu →",meta1b:"Taichan Gendut",meta1:"Our specialty",meta2:"Flavour locked in",meta3b:"From Rp39k",meta3:"6 skewers · ±200 g",
   mq:["Sate Taichan Gendut","Taichan Specialist","Sate Bawah Pohon","Sate Lilit","Katsu","Sei · Coming Soon","Vacuum-Sealed","@namufoodofficial"],
   story_eyebrow:"Our story",story_h2:"We welcome every order like a <em>guest</em>.",word_small:"to welcome guests warmly",
   story_p1:"Namu comes from the Indonesian word \"bertamu\", visiting as a guest. To us, hosting means serving our very best: food cooked with care, seasoning that never cuts corners, and flavour that brings people back.",
@@ -680,7 +682,6 @@ function setLang(l){
   const d=T[l];document.documentElement.lang=l;document.title=d.title;
   document.querySelectorAll("[data-i18n]").forEach(e=>{const k=e.dataset.i18n;if(d[k]!=null)e.textContent=d[k]});
   document.querySelectorAll("[data-i18n-html]").forEach(e=>{const k=e.dataset.i18nHtml;if(d[k]!=null)e.innerHTML=d[k]});
-  document.querySelectorAll(".wa-link").forEach(a=>a.href=waURL(d.wa_msg));
   document.querySelectorAll(".wa-item").forEach(a=>a.href=waURL(d.wa_item.replace("{item}",a.dataset.item)));
   const items=d.mq.map(x=>"<span>"+x+"</span>").join("");document.getElementById("mq").innerHTML=items+items;
   document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.lang===l));
@@ -723,11 +724,13 @@ function renderCart(){
   const s=document.getElementById("sendWA");s.setAttribute("aria-disabled",hasPack()?"false":"true");s.href=waURL(orderText());
 }
 function orderText(){
-  const d=T[LANG];
+  const d=T[LANG],v=id=>document.getElementById(id).value.trim();
   let t=d.o_hi+"\n";cart.forEach((l,i)=>{const lb=lineLabel(l);t+=`${i+1}. ${lb.t} | ${lb.s} | x${l.q} = ${rp(unit(l)*l.q)}\n`});
   t+=`\n${d.o_sub}: ${rp(total())} ${d.o_ong}\n`;
+  if(v("fName"))t+=`${d.o_name}: ${v("fName")}\n`;if(v("fAddr"))t+=`${d.o_addr}: ${v("fAddr")}\n`;if(v("fNote"))t+=`${d.o_note}: ${v("fNote")}\n`;
   return t+"\n"+d.o_end;
 }
+["fName","fAddr","fNote"].forEach(id=>document.getElementById(id).addEventListener("input",()=>{document.getElementById("sendWA").href=waURL(orderText())}));
 function buildPickers(){
   const d=T[LANG];
   document.querySelectorAll(".picker").forEach(pk=>{const box=pk.querySelector(".sizes"),cur=pk.dataset.sel||"s";box.replaceChildren();
@@ -750,6 +753,7 @@ document.querySelectorAll(".pack .add-btn").forEach(b=>b.addEventListener("click
   if(v===MIXKEY){const m=Object.assign({},mixState(pk));if(FLAVORS.filter(f=>m[f]>0).length===1){addToCart(FLAVORS.find(f=>m[f]>0),pk.dataset.pack,b)}else addToCart(MIXKEY,pk.dataset.pack,b,m)}else addToCart(v,pk.dataset.pack,b)}));
 document.getElementById("exAdd").addEventListener("click",e=>{const box=document.querySelector(".extra");let h=box.querySelector(".hint");if(!hasPack()){if(!h){h=el("div","hint");box.appendChild(h)}h.textContent=T[LANG].ex_need;return}if(h)h.remove();addToCart(document.getElementById("exFlavor").value,"x",e.currentTarget)});
 const drawer=document.getElementById("drawer");
+document.querySelectorAll(".order-link").forEach(a=>a.addEventListener("click",e=>{if(hasPack()){e.preventDefault();drawer.classList.add("open");renderCart()}}));
 document.getElementById("cbOpen").addEventListener("click",()=>{drawer.classList.add("open");renderCart()});
 drawer.querySelectorAll("[data-close]").forEach(x=>x.addEventListener("click",()=>drawer.classList.remove("open")));
 addEventListener("keydown",e=>{if(e.key==="Escape")drawer.classList.remove("open")});
