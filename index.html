@@ -696,7 +696,7 @@ let LANG="id";
 
 /* ===== ORDER CART ===== */
 const FLAVORS=["Sate Taichan Gendut","Sate Bawah Pohon","Sate Lilit"];
-const PACKS={s:{name:"Reguler (Newbie)",pcs:6,gr:200,price:39000},m:{name:"Gym Bro",pcs:9,gr:300,price:55000},l:{name:"Body Builder",pcs:15,gr:500,price:94000}};
+const PACKS={r:{name:"Reguler",pcs:6,gr:200,price:39000},s:{name:"Newbie",pcs:6,gr:200,price:39000},m:{name:"Gym Bro",pcs:9,gr:300,price:55000},l:{name:"Body Builder",pcs:15,gr:500,price:94000}};
 const EXTRA=6500;
 const rp=n=>"Rp"+n.toLocaleString("id-ID");
 const MIXKEY="mix";
@@ -739,7 +739,7 @@ function buildPickers(){
   document.querySelectorAll(".pack select,#exFlavor").forEach(sel=>{const v=sel.value;sel.replaceChildren();FLAVORS.forEach(f=>{const o=el("option",null,f);o.value=f;sel.appendChild(o)});if(sel.id!=="exFlavor"){const o=el("option",null,"🔀 "+T[LANG].mix);o.value=MIXKEY;sel.appendChild(o)}if(v)sel.value=v});
   document.querySelectorAll(".pack").forEach(pk=>{if(typeof renderMixer==="function")renderMixer(pk)});
 }
-document.querySelectorAll(".picker .reg-btn").forEach(b=>b.addEventListener("click",()=>{const pk=b.closest(".picker");const h=pk.querySelector(".hint");if(h)h.remove();addToCart(pk.dataset.item,"s",b)}));
+document.querySelectorAll(".picker .reg-btn").forEach(b=>b.addEventListener("click",()=>{const pk=b.closest(".picker");const h=pk.querySelector(".hint");if(h)h.remove();addToCart(pk.dataset.item,"r",b)}));
 document.querySelectorAll(".picker .on-btn").forEach(b=>b.addEventListener("click",()=>{const pk=b.closest(".picker");let h=pk.querySelector(".hint");if(!hasPack()){if(!h){h=el("div","hint");pk.appendChild(h)}h.textContent=T[LANG].ex_need;return}if(h)h.remove();addToCart(pk.dataset.item,"x",b)}));
 function mixState(pk){const n=PACKS[pk.dataset.pack].pcs;if(!pk._mix){const base=Math.floor(n/3);pk._mix={};FLAVORS.forEach((f,i)=>pk._mix[f]=base+(i<n-base*3?1:0))}return pk._mix}
 function renderMixer(pk){const d=T[LANG],mx=pk.querySelector(".mixer"),on=pk.querySelector("select").value===MIXKEY;mx.hidden=!on;if(!on)return;
