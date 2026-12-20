@@ -313,7 +313,8 @@ body.has-cart .fab{bottom:90px}
 .form-d label{font-size:.8rem;font-weight:700;color:#5d4b37}
 .form-d input,.form-d textarea{width:100%;border:1px solid #d9c7a8;border-radius:12px;padding:.7rem .8rem;font:500 .92rem var(--sans);background:#fff;color:var(--ink)}
 .form-d textarea{min-height:64px;resize:vertical}
-.drawer footer{padding:1rem 1.4rem 1.3rem;border-top:1px solid #e6d6bc;background:#fff8ec}
+.drawer footer{padding:1rem 1.4rem 1.3rem;border-top:1px solid #e6d6bc;background:#fff8ec;color:var(--ink);font-size:inherit}
+.drawer footer a.btn-wa,.drawer footer a.btn-wa:hover{color:#06290f}
 .tot{display:flex;justify-content:space-between;font-weight:800;font-size:1.05rem}
 .tot-note{font-size:.8rem;color:#6d5a44;margin:.3rem 0 .9rem}
 .drawer .btn-wa{width:100%;justify-content:center}
@@ -427,7 +428,7 @@ body.has-cart .fab{bottom:90px}
 
 <section class="packs" id="paket">
   <div class="wrap">
-    <div class="center reveal"><span class="eyebrow" data-i18n="pk_eyebrow">Paket Protein</span><h2 data-i18n-html="pk_h2">Buat kamu yang <em>lagi bulking</em></h2><p data-i18n="pk_p">Dada ayam fresh tanpa pengawet, ±30 gr protein per 100 gr, potongan gendut ±33 gr per tusuk. Pilih ukuran sesuai target harianmu, satu rasa atau campur. Sambal sudah termasuk.</p></div>
+    <div class="center reveal"><span class="eyebrow" data-i18n="pk_eyebrow">Paket Protein · Real Food</span><h2 data-i18n-html="pk_h2">Real food untuk <em>proses gym-mu</em></h2><p data-i18n="pk_p">Bukan shake, bukan suplemen. Ini makanan asli: dada ayam fresh tanpa pengawet dengan ±30 gr protein per 100 gr, buat kamu yang sedang berproses dan butuh protein untuk pemulihan dan pembentukan otot. Pilih ukuran sesuai kebutuhan harianmu, satu rasa atau campur. Sambal sudah termasuk.</p></div>
     <div class="pack-grid">
       <div class="pack reveal" data-pack="s"><span class="lvl" data-i18n="pk1_l">Reguler</span><h3>Newbie</h3><div class="amt">Rp39.000</div><ul><li data-i18n="pk1_a">6 tusuk</li><li data-i18n="pk1_b">±200 gr daging ayam</li><li data-i18n="pk1_p">±60 gr protein</li><li data-i18n="pk1_c">Pas untuk 1 kali makan</li></ul><select aria-label="Rasa"></select><div class="mixer" hidden></div><button class="add-btn" type="button" data-i18n="add">+ Tambah ke pesanan</button></div>
       <div class="pack hot reveal" data-pack="m"><span class="ribbon" data-i18n="pk_pop">Paling pas</span><span class="lvl" data-i18n="pk2_l">Medium</span><h3>Gym Bro</h3><div class="amt">Rp55.000</div><ul><li data-i18n="pk2_a">9 tusuk</li><li data-i18n="pk2_b">±300 gr daging ayam</li><li data-i18n="pk2_p">±90 gr protein</li><li data-i18n="pk2_c">Hemat Rp3.500 dibanding satuan</li></ul><select aria-label="Rasa"></select><div class="mixer" hidden></div><button class="add-btn" type="button" data-i18n="add">+ Tambah ke pesanan</button></div>
@@ -468,7 +469,7 @@ body.has-cart .fab{bottom:90px}
     <div class="why-grid six">
       <div class="why reveal"><div class="n">🍗</div><h3 data-i18n="w1t">±33 gr per tusuk</h3><p data-i18n="w1p">Bukan sate tipis yang habis sekali gigit. Tiap tusuk berisi potongan ayam gendut dan juicy, beratnya jelas di setiap paket.</p></div>
       <div class="why reveal"><div class="n">👨‍🍳</div><h3 data-i18n="w2t">Racikan chef berpengalaman</h3><p data-i18n="w2p">Bumbu diracik chef yang pernah menjadi asisten Bu Fransisca di acara masak legendaris Indonesia.</p></div>
-      <div class="why reveal"><div class="n">💪</div><h3 data-i18n="w3t">30 gr protein per 100 gr</h3><p data-i18n="w3p">Dibuat dari dada ayam. Paket Body Builder saja sudah ±150 gr protein, pas untuk meal prep anak gym.</p></div>
+      <div class="why reveal"><div class="n">💪</div><h3 data-i18n="w3t">Real food, 30 gr protein / 100 gr</h3><p data-i18n="w3p">Protein dari makanan asli, bukan bubuk. Dada ayam yang membantu otot pulih dan tumbuh, dari Newbie sampai Body Builder.</p></div>
       <div class="why reveal"><div class="n">🔥</div><h3 data-i18n="w4t">Ayam fresh, tanpa pengawet</h3><p data-i18n="w4p">Disiapkan sesuai pesanan dari ayam fresh, tanpa bahan pengawet. Sambalnya sudah termasuk.</p></div>
       <div class="why reveal"><div class="n">🧊</div><h3 data-i18n="w5t">Vacuum-sealed, tahan 2 minggu</h3><p data-i18n="w5p">Kemasan kedap udara mengunci bumbu. Simpan di freezer -18°C dan masak kapan pun kamu mau.</p></div>
       <div class="why reveal"><div class="n">💬</div><h3 data-i18n="w6t">Harga jelas, pesan sekali klik</h3><p data-i18n="w6p">Pilih paket, boleh campur rasa, dan pesananmu langsung tersusun rapi di WhatsApp. Kirim se-Jabodetabek.</p></div>
@@ -582,10 +583,7 @@ body.has-cart .fab{bottom:90px}
 <div class="cartbar" id="cartbar" aria-live="polite"><div class="sum"><span id="cbCount">0 item</span><small id="cbTotal">Rp0</small></div><button type="button" id="cbOpen" data-i18n="cb_btn">Lihat pesanan</button></div>
 <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drTitle"><div class="bg" data-close></div><div class="panel-d">
   <header><h3 id="drTitle" data-i18n="dr_t">Pesanan kamu</h3><button class="x" type="button" data-close aria-label="Tutup">×</button></header>
-  <div class="body"><div id="lines"></div>
-    <div class="form-d"><label for="fName" data-i18n="f_name">Nama</label><input id="fName" autocomplete="name">
-    <label for="fAddr" data-i18n="f_addr">Alamat / area pengiriman</label><textarea id="fAddr" autocomplete="street-address"></textarea>
-    <label for="fNote" data-i18n="f_note">Catatan (opsional)</label><input id="fNote" data-i18n-ph="f_note_ph"></div></div>
+  <div class="body"><div id="lines"></div></div>
   <footer><div class="tot"><span data-i18n="subtotal">Subtotal</span><span id="drTotal">Rp0</span></div><div class="tot-note" data-i18n="tot_note">Belum termasuk ongkir. Kirim se-Jabodetabek; ongkir, hari kirim & pembayaran dikonfirmasi admin lewat WhatsApp.</div>
   <a class="btn btn-wa" id="sendWA" href="#" target="_blank" rel="noopener"><svg class="wa-ico"><use href="#wa"/></svg><span data-i18n="send">Kirim pesanan ke WhatsApp</span></a></footer>
 </div></div>
@@ -596,7 +594,7 @@ const WA="6287842771981";
 const T={
  id:{mix:"Campur rasa",mix_hint:"Atur isi {n} tusuk:",mix_bad:"Total harus {n} tusuk (sekarang {m})",ex_need:"Pilih minimal 1 paket dulu, tambahan satuan hanya untuk melengkapi paket.",min_order:"Minimal order 1 paket. Tambahkan paket dulu ya.",
   from:"Mulai dari",reg_size:"6 tusuk · ±200 gr",add:"+ Tambah ke pesanan",added:"✓ Ditambahkan",
-  pk_eyebrow:"Paket Protein",pk_h2:"Buat kamu yang <em>lagi bulking</em>",pk_p:"Dada ayam fresh tanpa pengawet, ±30 gr protein per 100 gr, potongan gendut ±33 gr per tusuk. Pilih ukuran sesuai target harianmu, satu rasa atau campur. Sambal sudah termasuk.",
+  pk_eyebrow:"Paket Protein · Real Food",pk_h2:"Real food untuk <em>proses gym-mu</em>",pk_p:"Bukan shake, bukan suplemen. Ini makanan asli: dada ayam fresh tanpa pengawet dengan ±30 gr protein per 100 gr, buat kamu yang sedang berproses dan butuh protein untuk pemulihan dan pembentukan otot. Pilih ukuran sesuai kebutuhan harianmu, satu rasa atau campur. Sambal sudah termasuk.",
   pk_pop:"Paling pas",pk1_l:"Reguler",pk1_a:"6 tusuk",pk1_b:"±200 gr daging ayam",pk1_p:"±60 gr protein",pk1_c:"Pas untuk 1 kali makan",pk2_l:"Medium",pk2_a:"9 tusuk",pk2_b:"±300 gr daging ayam",pk2_p:"±90 gr protein",pk2_c:"Hemat Rp3.500 dibanding satuan",pk3_l:"Large",pk3_p:"±150 gr protein",pk3_a:"15 tusuk",pk3_b:"±500 gr daging ayam",pk3_c:"Stok meal prep beberapa hari",
   ex_t:"Kurang nendang? Tambah satuan",ex_p:"Rp6.500 per tusuk, tambahan untuk paket yang kamu pesan. Rasa bebas pilih.",ex_btn:"+ 1 tusuk",pk_note:"Berat dan protein ±, bisa sedikit berbeda per batch. Minimal order 1 paket. Kirim se-Jabodetabek, harga belum termasuk ongkir.",
   cb_btn:"Lihat pesanan",dr_t:"Pesanan kamu",f_name:"Nama",f_addr:"Alamat / area pengiriman",f_note:"Catatan (opsional)",f_note_ph:"Misal: kirim hari Sabtu",subtotal:"Subtotal",tot_note:"Belum termasuk ongkir. Kirim se-Jabodetabek; ongkir, hari kirim & pembayaran dikonfirmasi admin lewat WhatsApp.",send:"Kirim pesanan ke WhatsApp",
@@ -620,7 +618,7 @@ const T={
   vid_eyebrow:"Kisah Sate Taichan",vid_h2:"Sate kok <em>pucat?</em> Justru itu rahasianya.",
   vid_p:"Tonton cerita singkat asal-usul sate taichan, sate putih tanpa bumbu kacang yang lahir di Senayan, Jakarta. Versi Namu kami buat lebih gendut dan juicy.",
   why_eyebrow:"Kenapa Namufood",why_h2:"Gendut beneran, <em>bukan cuma nama</em>",why_p:"Enam alasan kenapa sekali coba, kamu bakal balik lagi.",
-  w1t:"±33 gr per tusuk",w1p:"Bukan sate tipis yang habis sekali gigit. Tiap tusuk berisi potongan ayam gendut dan juicy, beratnya jelas di setiap paket.",w2t:"Racikan chef berpengalaman",w2p:"Bumbu diracik chef yang pernah menjadi asisten Bu Fransisca di acara masak legendaris Indonesia.",w3t:"30 gr protein per 100 gr",w3p:"Dibuat dari dada ayam. Paket Body Builder saja sudah ±150 gr protein, pas untuk meal prep anak gym.",w4t:"Ayam fresh, tanpa pengawet",w4p:"Disiapkan sesuai pesanan dari ayam fresh, tanpa bahan pengawet. Sambalnya sudah termasuk.",w5t:"Vacuum-sealed, tahan 2 minggu",w5p:"Kemasan kedap udara mengunci bumbu. Simpan di freezer -18°C dan masak kapan pun kamu mau.",w6t:"Harga jelas, pesan sekali klik",w6p:"Pilih paket, boleh campur rasa, dan pesananmu langsung tersusun rapi di WhatsApp. Kirim se-Jabodetabek.",
+  w1t:"±33 gr per tusuk",w1p:"Bukan sate tipis yang habis sekali gigit. Tiap tusuk berisi potongan ayam gendut dan juicy, beratnya jelas di setiap paket.",w2t:"Racikan chef berpengalaman",w2p:"Bumbu diracik chef yang pernah menjadi asisten Bu Fransisca di acara masak legendaris Indonesia.",w3t:"Real food, 30 gr protein / 100 gr",w3p:"Protein dari makanan asli, bukan bubuk. Dada ayam yang membantu otot pulih dan tumbuh, dari Newbie sampai Body Builder.",w4t:"Ayam fresh, tanpa pengawet",w4p:"Disiapkan sesuai pesanan dari ayam fresh, tanpa bahan pengawet. Sambalnya sudah termasuk.",w5t:"Vacuum-sealed, tahan 2 minggu",w5p:"Kemasan kedap udara mengunci bumbu. Simpan di freezer -18°C dan masak kapan pun kamu mau.",w6t:"Harga jelas, pesan sekali klik",w6p:"Pilih paket, boleh campur rasa, dan pesananmu langsung tersusun rapi di WhatsApp. Kirim se-Jabodetabek.",
   how_eyebrow:"Cara pesan",how_h2:"Pesan <em>semudah chat</em>",how_p:"Pilih paket di website, kirim ke WhatsApp, dan tim kami konfirmasi ongkir serta jadwal kirimnya.",
   s1t:"Pilih menu",s1p:"Pilih paket (Newbie, Gym Bro, atau Body Builder), satu rasa atau campur, lalu klik tambah ke pesanan.",s2t:"Kirim ke WhatsApp",s2p:"Satu klik, rincian pesanan dan totalnya langsung terkirim ke 0878-4277-1981.",
   s3t:"Konfirmasi pesanan",s3p:"Admin kami cek ulang pesanan, lalu infokan ongkir dan jadwal kirim ke alamatmu.",s4t:"Pesanan dikirim",s4p:"Pesanan dikirim dalam kemasan vacuum-sealed, siap masuk freezer.",
@@ -637,7 +635,7 @@ const T={
   title:"Namufood — Spesialis Sate Taichan Gendut | Namu Sate House"},
  en:{mix:"Mix flavours",mix_hint:"Split your {n} skewers:",mix_bad:"Total must be {n} skewers (now {m})",ex_need:"Add at least 1 pack first; single skewers are add-ons to a pack.",min_order:"Minimum order is 1 pack. Please add a pack first.",
   from:"Starting at",reg_size:"6 skewers · ±200 g",add:"+ Add to order",added:"✓ Added",
-  pk_eyebrow:"Protein Packs",pk_h2:"Made for your <em>bulking season</em>",pk_p:"Fresh chicken breast with no preservatives, ±30 g protein per 100 g, chunky ±33 g skewers. Pick the size that fits your daily goal, one flavour or mixed. Sambal included.",
+  pk_eyebrow:"Protein Packs · Real Food",pk_h2:"Real food for <em>your gym journey</em>",pk_p:"Not a shake, not a supplement. This is real food: fresh chicken breast with no preservatives and ±30 g protein per 100 g, for everyone putting in the work and needing protein to recover and build muscle. Pick the size that fits your day, one flavour or mixed. Sambal included.",
   pk_pop:"Best fit",pk1_l:"Regular",pk1_a:"6 skewers",pk1_b:"±200 g chicken",pk1_p:"±60 g protein",pk1_c:"Right for one meal",pk2_l:"Medium",pk2_a:"9 skewers",pk2_b:"±300 g chicken",pk2_p:"±90 g protein",pk2_c:"Save Rp3,500 vs single skewers",pk3_l:"Large",pk3_p:"±150 g protein",pk3_a:"15 skewers",pk3_b:"±500 g chicken",pk3_c:"Meal-prep stock for a few days",
   ex_t:"Need more? Add single skewers",ex_p:"Rp6,500 per skewer, added on top of your pack. Any flavour.",ex_btn:"+ 1 skewer",pk_note:"Weight and protein are approximate and may vary slightly per batch. Minimum order 1 pack. We deliver across Jabodetabek; prices exclude delivery.",
   cb_btn:"View order",dr_t:"Your order",f_name:"Name",f_addr:"Delivery address / area",f_note:"Note (optional)",f_note_ph:"e.g. deliver on Saturday",subtotal:"Subtotal",tot_note:"Delivery not included. Jabodetabek only; our admin confirms fee, day and payment on WhatsApp.",send:"Send order to WhatsApp",
@@ -661,7 +659,7 @@ const T={
   vid_eyebrow:"The Taichan Story",vid_h2:"Pale satay? <em>That's the secret.</em>",
   vid_p:"Watch the short story of sate taichan, the white satay without peanut sauce that was born in Senayan, Jakarta. Namu's version is chunkier and juicier.",
   why_eyebrow:"Why Namufood",why_h2:"Truly chunky, <em>not just a name</em>",why_p:"Six reasons you will come back after the first bite.",
-  w1t:"±33 g per skewer",w1p:"Not the thin kind that disappears in one bite. Every skewer is a chunky, juicy piece of chicken, with the weight stated on every pack.",w2t:"An experienced chef's recipe",w2p:"Seasoned by a chef who assisted Bu Fransisca on one of Indonesia's legendary cooking shows.",w3t:"30 g protein per 100 g",w3p:"Made from chicken breast. The Body Builder pack alone carries ±150 g protein, ideal for gym meal prep.",w4t:"Fresh chicken, no preservatives",w4p:"Prepared to order from fresh chicken with no preservatives. Sambal is included.",w5t:"Vacuum-sealed, keeps 2 weeks",w5p:"Airtight packaging locks in the seasoning. Keep it at -18°C and cook whenever you like.",w6t:"Clear prices, one-tap ordering",w6p:"Pick your pack, mix flavours if you like, and your order lands neatly in WhatsApp. Delivery across Jabodetabek.",
+  w1t:"±33 g per skewer",w1p:"Not the thin kind that disappears in one bite. Every skewer is a chunky, juicy piece of chicken, with the weight stated on every pack.",w2t:"An experienced chef's recipe",w2p:"Seasoned by a chef who assisted Bu Fransisca on one of Indonesia's legendary cooking shows.",w3t:"Real food, 30 g protein / 100 g",w3p:"Protein from real food, not powder. Chicken breast that helps muscles recover and grow, from Newbie to Body Builder.",w4t:"Fresh chicken, no preservatives",w4p:"Prepared to order from fresh chicken with no preservatives. Sambal is included.",w5t:"Vacuum-sealed, keeps 2 weeks",w5p:"Airtight packaging locks in the seasoning. Keep it at -18°C and cook whenever you like.",w6t:"Clear prices, one-tap ordering",w6p:"Pick your pack, mix flavours if you like, and your order lands neatly in WhatsApp. Delivery across Jabodetabek.",
   how_eyebrow:"How to order",how_h2:"Ordering is <em>as easy as a chat</em>",how_p:"Pick your pack on the website, send it to WhatsApp, and our team confirms delivery fee and schedule.",
   s1t:"Pick your menu",s1p:"Choose a flavour and a pack (Newbie, Gym Bro or Body Builder), then add it to your order.",s2t:"Send to WhatsApp",s2p:"One tap sends your order details and total to 0878-4277-1981.",
   s3t:"Confirm your order",s3p:"Our admin double-checks your order and confirms the delivery fee and schedule.",s4t:"Order delivered",s4p:"Your order arrives vacuum-sealed, ready for the freezer.",
@@ -725,13 +723,11 @@ function renderCart(){
   const s=document.getElementById("sendWA");s.setAttribute("aria-disabled",hasPack()?"false":"true");s.href=waURL(orderText());
 }
 function orderText(){
-  const d=T[LANG],v=id=>document.getElementById(id).value.trim();
+  const d=T[LANG];
   let t=d.o_hi+"\n";cart.forEach((l,i)=>{const lb=lineLabel(l);t+=`${i+1}. ${lb.t} | ${lb.s} | x${l.q} = ${rp(unit(l)*l.q)}\n`});
   t+=`\n${d.o_sub}: ${rp(total())} ${d.o_ong}\n`;
-  if(v("fName"))t+=`${d.o_name}: ${v("fName")}\n`;if(v("fAddr"))t+=`${d.o_addr}: ${v("fAddr")}\n`;if(v("fNote"))t+=`${d.o_note}: ${v("fNote")}\n`;
   return t+"\n"+d.o_end;
 }
-["fName","fAddr","fNote"].forEach(id=>document.getElementById(id).addEventListener("input",()=>{document.getElementById("sendWA").href=waURL(orderText())}));
 function buildPickers(){
   const d=T[LANG];
   document.querySelectorAll(".picker").forEach(pk=>{const box=pk.querySelector(".sizes"),cur=pk.dataset.sel||"s";box.replaceChildren();
