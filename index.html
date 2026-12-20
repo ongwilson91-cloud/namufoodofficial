@@ -249,12 +249,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 .sizes button span{color:var(--muted)}
 .sizes button[aria-pressed="true"]{border-color:var(--ember-2);background:rgba(232,116,44,.18)}
 .sizes button[aria-pressed="true"] span{color:#ffd2b0}
-.pick-row{display:flex;gap:8px;align-items:center}
+.pick-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.add-btn.on-btn{flex:0 0 auto;background:transparent;color:var(--ember-2);border:1px solid var(--ember)}
+.add-btn.on-btn:hover{background:rgba(232,116,44,.15)}
+.add-btn.on-btn.done{background:var(--wa);color:var(--ink);border-color:var(--wa)}
 .add-btn{flex:1;background:var(--ember);color:var(--ink);border:0;border-radius:999px;padding:.75rem 1rem;font:800 .9rem var(--sans);cursor:pointer;transition:transform .15s,background .2s}
 .add-btn:hover{background:var(--ember-2)}
 .add-btn:active{transform:scale(.97)}
 .add-btn.done{background:var(--wa)}
-.feature .picker{max-width:520px}
+
 /* PROTEIN PACKS */
 .packs{background:linear-gradient(180deg,var(--char),var(--ink));color:var(--cream);position:relative;overflow:hidden}
 .packs::before{content:"";position:absolute;left:-160px;bottom:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(232,116,44,.22),transparent 70%);pointer-events:none}
@@ -400,21 +403,21 @@ body.has-cart .fab{bottom:90px}
   <div class="wrap">
     <div class="sec-head reveal">
       <div><span class="eyebrow" data-i18n="menu_eyebrow">Menu</span><h2 data-i18n-html="menu_h2">Menu <em>Namu Sate House</em></h2></div>
-      <p data-i18n="menu_p">Pilih ukuran, klik tambah, lalu kirim pesananmu ke WhatsApp. Semua sate dikemas vacuum-sealed, siap kamu masak atau panaskan di rumah.</p>
+      <p data-i18n="menu_p">Klik paket Reguler atau tambah per tusuk, lalu kirim pesananmu ke WhatsApp. Paket lebih besar ada di Paket Protein di bawah. Semua sate dikemas vacuum-sealed, siap kamu masak atau panaskan di rumah.</p>
     </div>
     <div class="menu-grid">
       <article class="card feature reveal"><div class="card-img"><img src="assets/taichan-plate.jpg" alt="Sate Taichan Gendut" loading="lazy" style="object-position:50% 55%"><span class="tag" data-i18n="tag_best">Spesialis</span></div>
         <div class="card-body"><h3>Sate Taichan Gendut</h3><p data-i18n="d_taichan">Menu spesialis Namu Sate House. Sate putih ala Jakarta dengan potongan ayam gendut dan juicy, dibumbui racikan khusus chef kami, paling nikmat dicocol sambal pedas dan perasan jeruk nipis.</p>
-        <div class="price"><div><small data-i18n="from">Mulai dari</small><b>Rp39.000</b></div><span data-i18n="reg_size">6 pcs · ±200 gr</span></div>
-        <div class="picker" data-item="Sate Taichan Gendut"><div class="sizes"></div><div class="pick-row"><button class="add-btn" type="button" data-i18n="add">+ Tambah ke pesanan</button></div></div></div></article>
+        <div class="price"><div><small data-i18n="from">Paket Reguler · 6 tusuk ±200 gr</small><b>Rp39.000</b></div><div style="text-align:right"><small data-i18n="addon_l">Add-on per tusuk</small><b>Rp6.500</b></div></div>
+        <div class="picker" data-item="Sate Taichan Gendut"><div class="pick-row"><button class="add-btn reg-btn" type="button" data-i18n="add_reg">+ Paket Reguler</button><button class="add-btn on-btn" type="button" data-i18n="add_on">+1 tusuk</button></div></div></div></article>
       <article class="card reveal"><div class="card-img"><img src="assets/bawah-pohon.jpg" alt="Sate Bawah Pohon" loading="lazy"><span class="tag" data-i18n="tag_bp">Bumbu Bali</span></div>
         <div class="card-body"><h3>Sate Bawah Pohon</h3><p data-i18n="d_bp">Potongan ayam besar ala taichan, tapi dibumbui racikan khas Bali yang kuning dan harum. Buat kamu yang suka taichan dengan rasa rempah.</p>
-        <div class="price"><div><small data-i18n="from">Mulai dari</small><b>Rp39.000</b></div><span data-i18n="reg_size">6 pcs · ±200 gr</span></div>
-        <div class="picker" data-item="Sate Bawah Pohon"><div class="sizes"></div><div class="pick-row"><button class="add-btn" type="button" data-i18n="add">+ Tambah ke pesanan</button></div></div></div></article>
+        <div class="price"><div><small data-i18n="from">Paket Reguler · 6 tusuk ±200 gr</small><b>Rp39.000</b></div><div style="text-align:right"><small data-i18n="addon_l">Add-on per tusuk</small><b>Rp6.500</b></div></div>
+        <div class="picker" data-item="Sate Bawah Pohon"><div class="pick-row"><button class="add-btn reg-btn" type="button" data-i18n="add_reg">+ Paket Reguler</button><button class="add-btn on-btn" type="button" data-i18n="add_on">+1 tusuk</button></div></div></div></article>
       <article class="card reveal"><div class="card-img"><img src="assets/lilit-grill.jpg" alt="Sate Lilit" loading="lazy"><span class="tag" data-i18n="tag_lilit">Bumbu Kuning</span></div>
         <div class="card-body"><h3>Sate Lilit</h3><p data-i18n="d_lilit">Sate lilit berbumbu kuning khas Bali, dililitkan di tusuk bambu lalu dibakar hingga harum dan sedikit gosong di pinggirnya.</p>
-        <div class="price"><div><small data-i18n="from">Mulai dari</small><b>Rp39.000</b></div><span data-i18n="reg_size">6 pcs · ±200 gr</span></div>
-        <div class="picker" data-item="Sate Lilit"><div class="sizes"></div><div class="pick-row"><button class="add-btn" type="button" data-i18n="add">+ Tambah ke pesanan</button></div></div></div></article>
+        <div class="price"><div><small data-i18n="from">Paket Reguler · 6 tusuk ±200 gr</small><b>Rp39.000</b></div><div style="text-align:right"><small data-i18n="addon_l">Add-on per tusuk</small><b>Rp6.500</b></div></div>
+        <div class="picker" data-item="Sate Lilit"><div class="pick-row"><button class="add-btn reg-btn" type="button" data-i18n="add_reg">+ Paket Reguler</button><button class="add-btn on-btn" type="button" data-i18n="add_on">+1 tusuk</button></div></div></div></article>
       <article class="card reveal"><div class="card-img"><img src="assets/katsu.jpg" alt="Katsu" loading="lazy"><span class="tag" data-i18n="tag_crispy">Crispy</span></div>
         <div class="card-body"><h3>Katsu</h3><p data-i18n="d_katsu">Dibalut panko yang renyah keemasan. Tinggal goreng atau panggang, cocok untuk lauk keluarga maupun bekal.</p>
         <div class="price"><span data-i18n="price">Harga menyusul</span><a href="#" class="wa-item" data-item="Katsu" target="_blank" rel="noopener" data-i18n="ask">Tanya →</a></div></div></article>
@@ -595,7 +598,7 @@ body.has-cart .fab{bottom:90px}
 const WA="6287842771981";
 const T={
  id:{mix:"Campur rasa",mix_hint:"Atur isi {n} tusuk:",mix_bad:"Total harus {n} tusuk (sekarang {m})",ex_need:"Pilih minimal 1 paket dulu, tambahan satuan hanya untuk melengkapi paket.",min_order:"Minimal order 1 paket. Tambahkan paket dulu ya.",
-  from:"Mulai dari",reg_size:"6 tusuk · ±200 gr",add:"+ Tambah ke pesanan",added:"✓ Ditambahkan",
+  from:"Paket Reguler · 6 tusuk ±200 gr",addon_l:"Add-on per tusuk",add_reg:"+ Paket Reguler",add_on:"+1 tusuk",reg_size:"6 tusuk · ±200 gr",add:"+ Tambah ke pesanan",added:"✓ Ditambahkan",
   pk_eyebrow:"Paket Protein · Real Food",pk_h2:"Real food untuk <em>proses gym-mu</em>",pk_p:"Bukan shake, bukan suplemen. Ini makanan asli: dada ayam fresh tanpa pengawet dengan ±30 gr protein per 100 gr, buat kamu yang sedang berproses dan butuh protein untuk pemulihan dan pembentukan otot. Pilih ukuran sesuai kebutuhan harianmu, satu rasa atau campur. Sambal sudah termasuk.",
   pk_pop:"Paling pas",pk1_l:"Reguler",pk1_a:"6 tusuk",pk1_b:"±200 gr daging ayam",pk1_p:"±60 gr protein",pk1_c:"Pas untuk 1 kali makan",pk2_l:"Medium",pk2_a:"9 tusuk",pk2_b:"±300 gr daging ayam",pk2_p:"±90 gr protein",pk2_c:"Hemat Rp3.500 dibanding satuan",pk3_l:"Large",pk3_p:"±150 gr protein",pk3_a:"15 tusuk",pk3_b:"±500 gr daging ayam",pk3_c:"Stok meal prep beberapa hari",
   ex_t:"Kurang nendang? Tambah satuan",ex_p:"Rp6.500 per tusuk, tambahan untuk paket yang kamu pesan. Rasa bebas pilih.",ex_btn:"+ 1 tusuk",pk_note:"Berat dan protein ±, bisa sedikit berbeda per batch. Minimal order 1 paket. Kirim se-Jabodetabek, harga belum termasuk ongkir.",
@@ -611,7 +614,7 @@ const T={
   story_p1:"Nama Namu diambil dari kata \"bertamu\". Buat kami, menjamu tamu artinya menyajikan yang terbaik: makanan yang dimasak dengan teliti, bumbu yang tidak setengah-setengah, dan rasa yang bikin orang ingin datang lagi.",
   story_p2:"Namufood lahir pada November 2026 dengan satu misi sederhana: membawa kehangatan dapur rumahan ke meja makanmu. Di bawah Namufood ada Namu Sate House, lini sate kami. Andalannya adalah Sate Taichan Gendut, disiapkan sesuai pesanan lalu dikemas vacuum-sealed supaya rasanya tetap terjaga sampai tiba di rumahmu.",
   chef_t:"Di balik dapur Namu",chef_p:"Chef kami telah teruji lewat pengalaman sebagai asisten Bu Fransisca di acara masak legendaris Indonesia. Pengalaman itulah yang kami bawa ke setiap tusuk sate Namu.",
-  menu_eyebrow:"Menu",menu_h2:"Menu <em>Namu Sate House</em>",menu_p:"Pilih ukuran, klik tambah, lalu kirim pesananmu ke WhatsApp. Semua sate dikemas vacuum-sealed, siap kamu masak atau panaskan di rumah.",
+  menu_eyebrow:"Menu",menu_h2:"Menu <em>Namu Sate House</em>",menu_p:"Klik paket Reguler atau tambah per tusuk, lalu kirim pesananmu ke WhatsApp. Paket lebih besar ada di Paket Protein di bawah. Semua sate dikemas vacuum-sealed, siap kamu masak atau panaskan di rumah.",
   tag_best:"Spesialis",tag_bali:"Bumbu Kuning",tag_smoke:"Segera hadir",tag_crispy:"Crispy",price:"Harga menyusul",ask:"Tanya →",soon:"Coming soon",follow:"Follow IG →",
   d_taichan:"Menu spesialis Namu Sate House. Sate putih ala Jakarta dengan potongan ayam gendut dan juicy, dibumbui racikan khusus chef kami, paling nikmat dicocol sambal pedas dan perasan jeruk nipis.",
   d_bp:"Potongan ayam besar ala taichan, tapi dibumbui racikan khas Bali yang kuning dan harum. Buat kamu yang suka taichan dengan rasa rempah.",d_lilit:"Sate lilit berbumbu kuning khas Bali, dililitkan di tusuk bambu lalu dibakar hingga harum dan sedikit gosong di pinggirnya.",tag_lilit:"Bumbu Kuning",tag_bp:"Bumbu Bali",grill_eyebrow:"Langsung dari panggangan",grill_h2:"Dibakar fresh, <em>harumnya sampai sini</em>",grill_p:"Setiap tusuk dibakar di atas arang sampai matang merata. Ini tiga andalan Namu Sate House saat di panggangan.",gcap1:"Sate Taichan Gendut",gcap2:"Sate Bawah Pohon",gcap3:"Sate Lilit",cap5:"Tiga andalan Namu",cap6:"Siap disajikan",
@@ -636,7 +639,7 @@ const T={
   wa_msg:"Halo Namufood, saya mau pesan Sate Taichan Gendut dari Namufood 🙏",wa_item:"Halo Namufood, saya mau tanya harga & paket {item} dari Namufood 🙏",
   title:"Namufood — Spesialis Sate Taichan Gendut | Namu Sate House"},
  en:{mix:"Mix flavours",mix_hint:"Split your {n} skewers:",mix_bad:"Total must be {n} skewers (now {m})",ex_need:"Add at least 1 pack first; single skewers are add-ons to a pack.",min_order:"Minimum order is 1 pack. Please add a pack first.",
-  from:"Starting at",reg_size:"6 skewers · ±200 g",add:"+ Add to order",added:"✓ Added",
+  from:"Regular pack · 6 skewers ±200 g",addon_l:"Add-on per skewer",add_reg:"+ Regular pack",add_on:"+1 skewer",reg_size:"6 skewers · ±200 g",add:"+ Add to order",added:"✓ Added",
   pk_eyebrow:"Protein Packs · Real Food",pk_h2:"Real food for <em>your gym journey</em>",pk_p:"Not a shake, not a supplement. This is real food: fresh chicken breast with no preservatives and ±30 g protein per 100 g, for everyone putting in the work and needing protein to recover and build muscle. Pick the size that fits your day, one flavour or mixed. Sambal included.",
   pk_pop:"Best fit",pk1_l:"Regular",pk1_a:"6 skewers",pk1_b:"±200 g chicken",pk1_p:"±60 g protein",pk1_c:"Right for one meal",pk2_l:"Medium",pk2_a:"9 skewers",pk2_b:"±300 g chicken",pk2_p:"±90 g protein",pk2_c:"Save Rp3,500 vs single skewers",pk3_l:"Large",pk3_p:"±150 g protein",pk3_a:"15 skewers",pk3_b:"±500 g chicken",pk3_c:"Meal-prep stock for a few days",
   ex_t:"Need more? Add single skewers",ex_p:"Rp6,500 per skewer, added on top of your pack. Any flavour.",ex_btn:"+ 1 skewer",pk_note:"Weight and protein are approximate and may vary slightly per batch. Minimum order 1 pack. We deliver across Jabodetabek; prices exclude delivery.",
@@ -652,7 +655,7 @@ const T={
   story_p1:"Namu comes from the Indonesian word \"bertamu\", visiting as a guest. To us, hosting means serving our very best: food cooked with care, seasoning that never cuts corners, and flavour that brings people back.",
   story_p2:"Namufood was born in November 2026 with a simple mission: to bring the warmth of a home kitchen to your table. Namu Sate House is our satay line, and its signature is Sate Taichan Gendut, prepared to order and vacuum-sealed so the flavour stays intact all the way to your home.",
   chef_t:"Behind the Namu kitchen",chef_p:"Our chef earned their skills as an assistant to Bu Fransisca on one of Indonesia's legendary cooking shows, and brings that experience to every skewer.",
-  menu_eyebrow:"Menu",menu_h2:"The <em>Namu Sate House</em> menu",menu_p:"Pick a size, tap add, then send your order to WhatsApp. Every satay comes vacuum-sealed, ready to cook or reheat at home.",
+  menu_eyebrow:"Menu",menu_h2:"The <em>Namu Sate House</em> menu",menu_p:"Add a Regular pack or single skewers, then send your order to WhatsApp. Bigger packs are in Protein Packs below. Every satay comes vacuum-sealed, ready to cook or reheat at home.",
   tag_best:"Specialty",tag_bali:"Yellow Spice",tag_smoke:"Coming soon",tag_crispy:"Crispy",price:"Price coming soon",ask:"Ask →",soon:"Coming soon",follow:"Follow IG →",
   d_taichan:"Namu Sate House's specialty. Jakarta-style white satay with chunky, juicy chicken in our chef's special marinade, best dipped in fiery sambal with a squeeze of lime.",
   d_bp:"Chunky taichan-style chicken skewers in a golden Balinese spice blend. For taichan lovers who want more spice.",d_lilit:"Balinese sate lilit in a golden yellow spice blend, wrapped around bamboo skewers and grilled until fragrant and lightly charred.",tag_lilit:"Yellow Spice",tag_bp:"Balinese Spice",grill_eyebrow:"Fresh off the grill",grill_h2:"Grilled fresh, <em>you can almost smell it</em>",grill_p:"Every skewer is grilled over charcoal until evenly cooked. Here are Namu Sate House's three signatures on the grill.",gcap1:"Sate Taichan Gendut",gcap2:"Sate Bawah Pohon",gcap3:"Sate Lilit",cap5:"Namu's three signatures",cap6:"Ready to serve",
@@ -693,7 +696,7 @@ let LANG="id";
 
 /* ===== ORDER CART ===== */
 const FLAVORS=["Sate Taichan Gendut","Sate Bawah Pohon","Sate Lilit"];
-const PACKS={s:{name:"Newbie",pcs:6,gr:200,price:39000},m:{name:"Gym Bro",pcs:9,gr:300,price:55000},l:{name:"Body Builder",pcs:15,gr:500,price:94000}};
+const PACKS={s:{name:"Reguler (Newbie)",pcs:6,gr:200,price:39000},m:{name:"Gym Bro",pcs:9,gr:300,price:55000},l:{name:"Body Builder",pcs:15,gr:500,price:94000}};
 const EXTRA=6500;
 const rp=n=>"Rp"+n.toLocaleString("id-ID");
 const MIXKEY="mix";
@@ -704,7 +707,7 @@ const unit=l=>l.p==="x"?EXTRA:PACKS[l.p].price;
 const total=()=>cart.reduce((a,l)=>a+unit(l)*l.q,0);
 function addToCart(f,p,btn,mix){
   const mk=mix?JSON.stringify(mix):"";const ex=cart.find(l=>l.f===f&&l.p===p&&JSON.stringify(l.mix||"")===JSON.stringify(mk?mix:""));ex?ex.q++:cart.push(mix?{f,p,q:1,mix}:{f,p,q:1});saveCart();renderCart();
-  if(btn){const d=T[LANG];btn.classList.add("done");btn.textContent=d.added;clearTimeout(btn._t);btn._t=setTimeout(()=>{btn.classList.remove("done");btn.textContent=btn.dataset.i18n==="ex_btn"?d.ex_btn:d.add},1200)}
+  if(btn){const d=T[LANG];btn.classList.add("done");btn.textContent=d.added;clearTimeout(btn._t);btn._t=setTimeout(()=>{btn.classList.remove("done");btn.textContent=d[btn.dataset.i18n]||d.add},1200)}
 }
 const mixText=m=>FLAVORS.filter(f=>m[f]>0).map(f=>m[f]+" "+f.replace("Sate ","")).join(" + ");
 function lineLabel(l){const d=T[LANG];if(l.f===MIXKEY)return{t:d.pack+" "+PACKS[l.p].name+" ("+d.mix+")",s:mixText(l.mix)+" · ±"+PACKS[l.p].gr+(LANG==="id"?" gr":" g")};return l.p==="x"?{t:l.f,s:d.extra+" · "+rp(EXTRA)+"/"+(LANG==="id"?"tusuk":"skewer")}:{t:l.f,s:d.pack+" "+PACKS[l.p].name+" · "+PACKS[l.p].pcs+" "+d.items+" · ±"+PACKS[l.p].gr+(LANG==="id"?" gr":" g")}}
@@ -733,13 +736,11 @@ function orderText(){
 ["fName","fAddr","fNote"].forEach(id=>document.getElementById(id).addEventListener("input",()=>{document.getElementById("sendWA").href=waURL(orderText())}));
 function buildPickers(){
   const d=T[LANG];
-  document.querySelectorAll(".picker").forEach(pk=>{const box=pk.querySelector(".sizes"),cur=pk.dataset.sel||"s";box.replaceChildren();
-    Object.entries(PACKS).forEach(([k,P])=>{const b=el("button");b.type="button";b.setAttribute("aria-pressed",k===cur);b.append(el("b",null,P.name),el("span",null,P.pcs+" "+(LANG==="id"?"tsk":"pcs")+" · "+rp(P.price).replace("Rp","")));
-      b.addEventListener("click",()=>{pk.dataset.sel=k;box.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b))});box.appendChild(b)})});
   document.querySelectorAll(".pack select,#exFlavor").forEach(sel=>{const v=sel.value;sel.replaceChildren();FLAVORS.forEach(f=>{const o=el("option",null,f);o.value=f;sel.appendChild(o)});if(sel.id!=="exFlavor"){const o=el("option",null,"🔀 "+T[LANG].mix);o.value=MIXKEY;sel.appendChild(o)}if(v)sel.value=v});
   document.querySelectorAll(".pack").forEach(pk=>{if(typeof renderMixer==="function")renderMixer(pk)});
 }
-document.querySelectorAll(".picker .add-btn").forEach(b=>b.addEventListener("click",()=>{const pk=b.closest(".picker");addToCart(pk.dataset.item,pk.dataset.sel||"s",b)}));
+document.querySelectorAll(".picker .reg-btn").forEach(b=>b.addEventListener("click",()=>{const pk=b.closest(".picker");const h=pk.querySelector(".hint");if(h)h.remove();addToCart(pk.dataset.item,"s",b)}));
+document.querySelectorAll(".picker .on-btn").forEach(b=>b.addEventListener("click",()=>{const pk=b.closest(".picker");let h=pk.querySelector(".hint");if(!hasPack()){if(!h){h=el("div","hint");pk.appendChild(h)}h.textContent=T[LANG].ex_need;return}if(h)h.remove();addToCart(pk.dataset.item,"x",b)}));
 function mixState(pk){const n=PACKS[pk.dataset.pack].pcs;if(!pk._mix){const base=Math.floor(n/3);pk._mix={};FLAVORS.forEach((f,i)=>pk._mix[f]=base+(i<n-base*3?1:0))}return pk._mix}
 function renderMixer(pk){const d=T[LANG],mx=pk.querySelector(".mixer"),on=pk.querySelector("select").value===MIXKEY;mx.hidden=!on;if(!on)return;
   const n=PACKS[pk.dataset.pack].pcs,m=mixState(pk),sum=FLAVORS.reduce((a,f)=>a+m[f],0);mx.replaceChildren(el("div","mh",d.mix_hint.replace("{n}",n)));
