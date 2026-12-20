@@ -6,7 +6,7 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
 <title>Namufood — Spesialis Sate Taichan Gendut | Namu Sate House</title>
-<meta name="description" content="Namufood (Namu Sate House): spesialis Sate Taichan Gendut. Juga ada Sate Bawah Pohon, Sate Lilit dan Katsu, dikemas vacuum-sealed. Sei segera hadir.">
+<meta name="description" content="Namufood (Namu Sate House): spesialis Sate Taichan Gendut. Sate Taichan, Bawah Pohon & Lilit mulai Rp39.000 (6 tusuk ±200 gr), Paket Protein Gym Bro & Body Builder. Pesan langsung via WhatsApp.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -238,6 +238,82 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   .story-visual .stamp{left:-6px}
   .fab{width:54px;height:54px;right:14px;bottom:14px}
 }
+
+/* ORDER / PRICING */
+.card .price b{font-family:var(--display);font-size:1.15rem;color:var(--cream)}
+.card .price small{display:block;font-size:.78rem;color:var(--muted)}
+.picker{display:flex;flex-direction:column;gap:.6rem;margin-top:.7rem;padding-top:.9rem;border-top:1px dashed rgba(255,255,255,.12)}
+.sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.sizes button{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);color:var(--cream);border-radius:12px;padding:.5rem .4rem;font:600 .74rem/1.25 var(--sans);cursor:pointer;text-align:center}
+.sizes button b{display:block;font-size:.86rem;color:#fff}
+.sizes button span{color:var(--muted)}
+.sizes button[aria-pressed="true"]{border-color:var(--ember-2);background:rgba(232,116,44,.18)}
+.sizes button[aria-pressed="true"] span{color:#ffd2b0}
+.pick-row{display:flex;gap:8px;align-items:center}
+.add-btn{flex:1;background:var(--ember);color:var(--ink);border:0;border-radius:999px;padding:.75rem 1rem;font:800 .9rem var(--sans);cursor:pointer;transition:transform .15s,background .2s}
+.add-btn:hover{background:var(--ember-2)}
+.add-btn:active{transform:scale(.97)}
+.add-btn.done{background:var(--wa)}
+.feature .picker{max-width:520px}
+/* PROTEIN PACKS */
+.packs{background:linear-gradient(180deg,var(--char),var(--ink));color:var(--cream);position:relative;overflow:hidden}
+.packs::before{content:"";position:absolute;left:-160px;bottom:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(232,116,44,.22),transparent 70%);pointer-events:none}
+.packs .center p{color:#cbbba3}
+.pack-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:3rem;position:relative}
+.pack{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:1.8rem 1.6rem;display:flex;flex-direction:column;gap:.9rem;position:relative}
+.pack.hot{border-color:var(--ember);box-shadow:0 24px 60px -30px rgba(232,116,44,.8);background:rgba(232,116,44,.08)}
+.pack .ribbon{position:absolute;top:-12px;right:18px;background:var(--ember);color:var(--ink);font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:.35rem .75rem;border-radius:999px}
+.pack .lvl{font-size:.74rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--ember-2)}
+.pack h3{font-size:1.6rem}
+.pack .amt{font-family:var(--display);font-size:2.2rem;font-weight:700;line-height:1}
+.pack .amt small{font-family:var(--sans);font-size:.85rem;font-weight:600;color:var(--muted)}
+.pack ul{list-style:none;display:grid;gap:.4rem;font-size:.92rem;color:#e3d2b1}
+.pack li::before{content:"✓";color:var(--ember-2);font-weight:800;margin-right:.55rem}
+.pack select,.extra select{width:100%;background:var(--ink);color:var(--cream);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.7rem .8rem;font:600 .9rem var(--sans)}
+.pack .add-btn{flex:none}
+.extra{margin-top:20px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;background:rgba(255,255,255,.04);border:1px dashed rgba(255,255,255,.2);border-radius:var(--radius);padding:1.2rem 1.4rem;position:relative}
+.extra b{font-family:var(--display);font-size:1.2rem}
+.extra .ctrl{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.extra select{width:auto}
+.pack-note{text-align:center;margin-top:1.4rem;font-size:.84rem;color:var(--muted);position:relative}
+/* CART */
+.cartbar{position:fixed;left:50%;bottom:18px;transform:translate(-50%,140%);z-index:70;display:flex;align-items:center;gap:14px;background:var(--cream);color:var(--ink);border-radius:999px;padding:.55rem .6rem .55rem 1.2rem;box-shadow:0 18px 50px -12px rgba(0,0,0,.6);transition:transform .35s cubic-bezier(.2,.8,.2,1);width:min(560px,calc(100vw - 28px))}
+.cartbar.show{transform:translate(-50%,0)}
+.cartbar .sum{flex:1;font-weight:700;font-size:.92rem;line-height:1.25}
+.cartbar .sum small{display:block;font-weight:600;color:#6d5a44;font-size:.78rem}
+.cartbar button{background:var(--espresso);color:var(--cream);border:0;border-radius:999px;padding:.8rem 1.2rem;font:800 .9rem var(--sans);cursor:pointer}
+body.has-cart .fab{bottom:90px}
+.drawer{position:fixed;inset:0;z-index:80;display:none}
+.drawer.open{display:block}
+.drawer .bg{position:absolute;inset:0;background:rgba(10,7,4,.6);backdrop-filter:blur(3px)}
+.drawer .panel-d{position:absolute;right:0;top:0;bottom:0;width:min(440px,100vw);background:var(--cream);color:var(--ink);display:flex;flex-direction:column;box-shadow:-20px 0 60px -20px rgba(0,0,0,.5)}
+.drawer header{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 1.4rem;border-bottom:1px solid #e6d6bc}
+.drawer header h3{font-size:1.35rem}
+.drawer .x{background:none;border:0;font-size:1.6rem;cursor:pointer;line-height:1;color:var(--ink)}
+.drawer .body{flex:1;overflow:auto;padding:1rem 1.4rem}
+.line{display:flex;gap:12px;align-items:center;padding:.85rem 0;border-bottom:1px dashed #e0d2ba}
+.line .info{flex:1;font-size:.9rem;line-height:1.35}
+.line .info b{display:block;font-size:.95rem}
+.line .info span{color:#6d5a44;font-size:.82rem}
+.line .lp{font-weight:800;font-size:.9rem;white-space:nowrap}
+.qty{display:flex;align-items:center;border:1px solid #d9c7a8;border-radius:999px;background:#fff}
+.qty button{background:none;border:0;width:30px;height:30px;font:800 1rem var(--sans);cursor:pointer;color:var(--ink)}
+.qty span{min-width:20px;text-align:center;font-weight:800;font-size:.9rem}
+.empty{color:#6d5a44;text-align:center;padding:2rem 0}
+.form-d{display:grid;gap:.6rem;margin-top:1.2rem}
+.form-d label{font-size:.8rem;font-weight:700;color:#5d4b37}
+.form-d input,.form-d textarea{width:100%;border:1px solid #d9c7a8;border-radius:12px;padding:.7rem .8rem;font:500 .92rem var(--sans);background:#fff;color:var(--ink)}
+.form-d textarea{min-height:64px;resize:vertical}
+.drawer footer{padding:1rem 1.4rem 1.3rem;border-top:1px solid #e6d6bc;background:#fff8ec}
+.tot{display:flex;justify-content:space-between;font-weight:800;font-size:1.05rem}
+.tot-note{font-size:.8rem;color:#6d5a44;margin:.3rem 0 .9rem}
+.drawer .btn-wa{width:100%;justify-content:center}
+.drawer .btn-wa[aria-disabled="true"]{opacity:.45;pointer-events:none}
+@media (max-width:980px){.pack-grid{grid-template-columns:1fr;max-width:460px;margin-inline:auto}}
+@media (max-width:560px){.sizes button{font-size:.66rem;padding:.5rem .25rem}.sizes button b{font-size:.76rem;white-space:nowrap}.sizes button span{white-space:nowrap}.extra{flex-direction:column;align-items:stretch}.extra .ctrl{justify-content:stretch}.extra select{flex:1}}
+.why-grid.six{grid-template-columns:repeat(3,1fr)}
+@media (max-width:980px){.why-grid.six{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.why-grid.six{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
@@ -251,6 +327,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
     <nav class="nav-links">
       <a href="#cerita" data-i18n="nav_story">Cerita</a>
       <a href="#menu" data-i18n="nav_menu">Menu</a>
+      <a href="#paket" data-i18n="nav_pack">Paket Protein</a>
       <a href="#kisah" data-i18n="nav_vid">Kisah Taichan</a>
       <a href="#cara-pesan" data-i18n="nav_how">Cara Pesan</a>
       <a href="#panduan" data-i18n="nav_guide">Penyajian</a>
@@ -280,7 +357,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
     <div class="hero-meta">
       <div><b data-i18n="meta1b">Taichan Gendut</b><span data-i18n="meta1">Menu spesialis</span></div>
       <div><b>Vacuum-sealed</b><span data-i18n="meta2">Rasa tetap terjaga</span></div>
-      <div><b data-i18n="meta3b">Segera hadir</b><span data-i18n="meta3">Info harga &amp; pengiriman</span></div>
+      <div><b data-i18n="meta3b">Mulai Rp39rb</b><span data-i18n="meta3">6 tusuk · ±200 gr</span></div>
       <div><b><a href="https://www.instagram.com/namufoodofficial/" target="_blank" rel="noopener">@namufoodofficial</a></b><span>Instagram</span></div>
     </div>
   </div>
@@ -313,25 +390,42 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   <div class="wrap">
     <div class="sec-head reveal">
       <div><span class="eyebrow" data-i18n="menu_eyebrow">Menu</span><h2 data-i18n-html="menu_h2">Menu <em>Namu Sate House</em></h2></div>
-      <p data-i18n="menu_p">Semua menu dikemas vacuum-sealed dan siap kamu masak atau panaskan di rumah. Detail harga dan pengiriman segera hadir, sementara itu silakan tanya lewat WhatsApp.</p>
+      <p data-i18n="menu_p">Pilih ukuran, klik tambah, lalu kirim pesananmu ke WhatsApp. Semua sate dikemas vacuum-sealed, siap kamu masak atau panaskan di rumah.</p>
     </div>
     <div class="menu-grid">
       <article class="card feature reveal"><div class="card-img"><img src="assets/taichan-plate.jpg" alt="Sate Taichan Gendut" loading="lazy" style="object-position:50% 55%"><span class="tag" data-i18n="tag_best">Spesialis</span></div>
         <div class="card-body"><h3>Sate Taichan Gendut</h3><p data-i18n="d_taichan">Menu spesialis Namu Sate House. Sate putih ala Jakarta dengan potongan ayam gendut dan juicy, dibumbui racikan khusus chef kami, paling nikmat dicocol sambal pedas dan perasan jeruk nipis.</p>
-        <div class="price"><span data-i18n="price">Harga segera hadir</span><a href="#" class="wa-item" data-item="Sate Taichan Gendut" target="_blank" rel="noopener" data-i18n="ask">Tanya →</a></div></div></article>
+        <div class="price"><div><small data-i18n="from">Mulai dari</small><b>Rp39.000</b></div><span data-i18n="reg_size">6 pcs · ±200 gr</span></div>
+        <div class="picker" data-item="Sate Taichan Gendut"><div class="sizes"></div><div class="pick-row"><button class="add-btn" type="button" data-i18n="add">+ Tambah ke pesanan</button></div></div></div></article>
       <article class="card reveal"><div class="card-img"><img src="assets/bawah-pohon.jpg" alt="Sate Bawah Pohon" loading="lazy"><span class="tag" data-i18n="tag_bp">Bumbu Bali</span></div>
         <div class="card-body"><h3>Sate Bawah Pohon</h3><p data-i18n="d_bp">Potongan ayam besar ala taichan, tapi dibumbui racikan khas Bali yang kuning dan harum. Buat kamu yang suka taichan dengan rasa rempah.</p>
-        <div class="price"><span data-i18n="price">Harga segera hadir</span><a href="#" class="wa-item" data-item="Sate Bawah Pohon" target="_blank" rel="noopener" data-i18n="ask">Tanya →</a></div></div></article>
+        <div class="price"><div><small data-i18n="from">Mulai dari</small><b>Rp39.000</b></div><span data-i18n="reg_size">6 pcs · ±200 gr</span></div>
+        <div class="picker" data-item="Sate Bawah Pohon"><div class="sizes"></div><div class="pick-row"><button class="add-btn" type="button" data-i18n="add">+ Tambah ke pesanan</button></div></div></div></article>
       <article class="card reveal"><div class="card-img"><img src="assets/lilit-grill.jpg" alt="Sate Lilit" loading="lazy"><span class="tag" data-i18n="tag_lilit">Bumbu Kuning</span></div>
         <div class="card-body"><h3>Sate Lilit</h3><p data-i18n="d_lilit">Sate lilit berbumbu kuning khas Bali, dililitkan di tusuk bambu lalu dibakar hingga harum dan sedikit gosong di pinggirnya.</p>
-        <div class="price"><span data-i18n="price">Harga segera hadir</span><a href="#" class="wa-item" data-item="Sate Lilit" target="_blank" rel="noopener" data-i18n="ask">Tanya →</a></div></div></article>
+        <div class="price"><div><small data-i18n="from">Mulai dari</small><b>Rp39.000</b></div><span data-i18n="reg_size">6 pcs · ±200 gr</span></div>
+        <div class="picker" data-item="Sate Lilit"><div class="sizes"></div><div class="pick-row"><button class="add-btn" type="button" data-i18n="add">+ Tambah ke pesanan</button></div></div></div></article>
       <article class="card reveal"><div class="card-img"><img src="assets/katsu.jpg" alt="Katsu" loading="lazy"><span class="tag" data-i18n="tag_crispy">Crispy</span></div>
         <div class="card-body"><h3>Katsu</h3><p data-i18n="d_katsu">Dibalut panko yang renyah keemasan. Tinggal goreng atau panggang, cocok untuk lauk keluarga maupun bekal.</p>
-        <div class="price"><span data-i18n="price">Harga segera hadir</span><a href="#" class="wa-item" data-item="Katsu" target="_blank" rel="noopener" data-i18n="ask">Tanya →</a></div></div></article>
+        <div class="price"><span data-i18n="price">Harga menyusul</span><a href="#" class="wa-item" data-item="Katsu" target="_blank" rel="noopener" data-i18n="ask">Tanya →</a></div></div></article>
       <article class="card soon reveal"><div class="card-img"><div class="soon-inner"><span data-i18n="soon">Coming soon</span><b>Sei</b></div><span class="tag" data-i18n="tag_smoke">Segera hadir</span></div>
         <div class="card-body"><h3>Sei</h3><p data-i18n="d_sei">Menu baru yang sedang kami siapkan. Pantau Instagram kami untuk kabar peluncurannya.</p>
         <div class="price"><span data-i18n="soon">Coming soon</span><a href="https://www.instagram.com/namufoodofficial/" target="_blank" rel="noopener" data-i18n="follow">Follow IG →</a></div></div></article>
     </div>
+  </div>
+</section>
+
+
+<section class="packs" id="paket">
+  <div class="wrap">
+    <div class="center reveal"><span class="eyebrow" data-i18n="pk_eyebrow">Paket Protein</span><h2 data-i18n-html="pk_h2">Buat kamu yang <em>lagi bulking</em></h2><p data-i18n="pk_p">Daging ayam utuh, potongan gendut ±33 gr per tusuk, dibakar tanpa saus kacang. Pilih ukuran sesuai target harianmu, lalu pilih rasanya.</p></div>
+    <div class="pack-grid">
+      <div class="pack reveal" data-pack="s"><span class="lvl" data-i18n="pk1_l">Reguler</span><h3>Newbie</h3><div class="amt">Rp39.000</div><ul><li data-i18n="pk1_a">6 tusuk</li><li data-i18n="pk1_b">±200 gr daging ayam</li><li data-i18n="pk1_c">Pas untuk 1 kali makan</li></ul><select aria-label="Rasa"></select><button class="add-btn" type="button" data-i18n="add">+ Tambah ke pesanan</button></div>
+      <div class="pack hot reveal" data-pack="m"><span class="ribbon" data-i18n="pk_pop">Paling pas</span><span class="lvl" data-i18n="pk2_l">Medium</span><h3>Gym Bro</h3><div class="amt">Rp55.000</div><ul><li data-i18n="pk2_a">9 tusuk</li><li data-i18n="pk2_b">±300 gr daging ayam</li><li data-i18n="pk2_c">Hemat Rp3.500 dibanding satuan</li></ul><select aria-label="Rasa"></select><button class="add-btn" type="button" data-i18n="add">+ Tambah ke pesanan</button></div>
+      <div class="pack reveal" data-pack="l"><span class="lvl" data-i18n="pk3_l">Large</span><h3>Body Builder</h3><div class="amt">Rp94.000</div><ul><li data-i18n="pk3_a">15 tusuk</li><li data-i18n="pk3_b">±500 gr daging ayam</li><li data-i18n="pk3_c">Stok meal prep beberapa hari</li></ul><select aria-label="Rasa"></select><button class="add-btn" type="button" data-i18n="add">+ Tambah ke pesanan</button></div>
+    </div>
+    <div class="extra reveal"><div><b data-i18n="ex_t">Kurang nendang? Tambah satuan</b><div style="color:var(--muted);font-size:.88rem" data-i18n="ex_p">Rp6.500 per tusuk, rasa bebas pilih.</div></div><div class="ctrl"><select aria-label="Rasa" id="exFlavor"></select><button class="add-btn" type="button" id="exAdd" data-i18n="ex_btn">+ 1 tusuk</button></div></div>
+    <p class="pack-note" data-i18n="pk_note">Berat ±, bisa sedikit berbeda per batch. Harga belum termasuk ongkir.</p>
   </div>
 </section>
 
@@ -361,26 +455,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
 <section class="benefits">
   <div class="wrap">
-    <div class="center reveal"><span class="eyebrow" data-i18n="why_eyebrow">Kenapa Namufood</span><h2 data-i18n-html="why_h2">Rasa rumahan, <em>tanpa repot</em></h2></div>
-    <div class="why-grid">
-      <div class="why reveal"><div class="n">🍢</div><h3 data-i18n="w1t">Dibuat sesuai pesanan</h3><p data-i18n="w1p">Setiap batch disiapkan untuk pesanan yang masuk, bukan stok yang menumpuk.</p></div>
-      <div class="why reveal"><div class="n">🧊</div><h3 data-i18n="w2t">Vacuum-sealed</h3><p data-i18n="w2p">Kemasan kedap udara menjaga bumbu meresap dan rasa tetap terjaga hingga tiba di rumahmu.</p></div>
-      <div class="why reveal"><div class="n">🔥</div><h3 data-i18n="w3t">Praktis di rumah</h3><p data-i18n="w3p">Simpan di freezer, lalu masak kapan pun kamu mau. Cocok untuk makan keluarga, arisan, atau stok mingguan.</p></div>
-      <div class="why reveal"><div class="n">🎁</div><h3 data-i18n="w4t">Siap jadi hantaran</h3><p data-i18n="w4p">Dikemas rapi dalam tas cantik, jadi pas juga untuk dibawa bertamu atau dijadikan hadiah.</p></div>
+    <div class="center reveal"><span class="eyebrow" data-i18n="why_eyebrow">Kenapa Namufood</span><h2 data-i18n-html="why_h2">Gendut beneran, <em>bukan cuma nama</em></h2><p data-i18n="why_p">Enam alasan kenapa sekali coba, kamu bakal balik lagi.</p></div>
+    <div class="why-grid six">
+      <div class="why reveal"><div class="n">🍗</div><h3 data-i18n="w1t">±33 gr per tusuk</h3><p data-i18n="w1p">Bukan sate tipis yang habis sekali gigit. Tiap tusuk berisi potongan ayam gendut dan juicy, beratnya jelas di setiap paket.</p></div>
+      <div class="why reveal"><div class="n">👨‍🍳</div><h3 data-i18n="w2t">Racikan chef berpengalaman</h3><p data-i18n="w2p">Bumbu diracik chef yang pernah menjadi asisten Bu Fransisca di acara masak legendaris Indonesia.</p></div>
+      <div class="why reveal"><div class="n">💪</div><h3 data-i18n="w3t">Ramah target protein</h3><p data-i18n="w3p">Daging ayam utuh, dibakar, tanpa saus kacang. Pilih paket Newbie sampai Body Builder sesuai kebutuhanmu.</p></div>
+      <div class="why reveal"><div class="n">🔥</div><h3 data-i18n="w4t">Dibuat sesuai pesanan</h3><p data-i18n="w4p">Setiap batch disiapkan untuk pesanan yang masuk, bukan stok yang menumpuk.</p></div>
+      <div class="why reveal"><div class="n">🧊</div><h3 data-i18n="w5t">Vacuum-sealed, tahan 2 minggu</h3><p data-i18n="w5p">Kemasan kedap udara mengunci bumbu. Simpan di freezer -18°C dan masak kapan pun kamu mau.</p></div>
+      <div class="why reveal"><div class="n">💬</div><h3 data-i18n="w6t">Harga jelas, pesan sekali klik</h3><p data-i18n="w6p">Pilih paket di website, pesananmu langsung tersusun rapi di WhatsApp. Tinggal konfirmasi ongkir.</p></div>
     </div>
   </div>
 </section>
 
 <section class="how" id="cara-pesan">
   <div class="wrap">
-    <div class="center reveal"><span class="eyebrow" style="color:#ffc79c" data-i18n="how_eyebrow">Cara pesan</span><h2 data-i18n-html="how_h2">Pesan <em>semudah chat</em></h2><p data-i18n="how_p">Detail harga, jadwal, dan area pengiriman sedang kami finalkan dan segera hadir.</p></div>
+    <div class="center reveal"><span class="eyebrow" style="color:#ffc79c" data-i18n="how_eyebrow">Cara pesan</span><h2 data-i18n-html="how_h2">Pesan <em>semudah chat</em></h2><p data-i18n="how_p">Pilih paket di website, kirim ke WhatsApp, dan tim kami konfirmasi ongkir serta jadwal kirimnya.</p></div>
     <div class="steps">
-      <div class="step reveal"><h3 data-i18n="s1t">Pilih menu</h3><p data-i18n="s1p">Sate Taichan Gendut, Sate Bawah Pohon, Sate Lilit, Katsu, atau campur semuanya.</p></div>
-      <div class="step reveal"><h3 data-i18n="s2t">Chat WhatsApp</h3><p data-i18n="s2p">Kirim pesananmu ke 0878-4277-1981. Tim kami akan bantu cek ketersediaan.</p></div>
-      <div class="step reveal"><h3 data-i18n="s3t">Konfirmasi pesanan</h3><p data-i18n="s3p">Tim kami akan mengonfirmasi detail pesanan, harga, dan jadwalnya.</p></div>
-      <div class="step reveal"><h3 data-i18n="s4t">Pesanan dikirim</h3><p data-i18n="s4p">Pesanan dikirim dalam kemasan vacuum-sealed. Info area dan jadwal kirim segera hadir.</p></div>
+      <div class="step reveal"><h3 data-i18n="s1t">Pilih menu</h3><p data-i18n="s1p">Pilih rasa dan paket (Newbie, Gym Bro, atau Body Builder), lalu klik tambah ke pesanan.</p></div>
+      <div class="step reveal"><h3 data-i18n="s2t">Kirim ke WhatsApp</h3><p data-i18n="s2p">Satu klik, rincian pesanan dan totalnya langsung terkirim ke 0878-4277-1981.</p></div>
+      <div class="step reveal"><h3 data-i18n="s3t">Konfirmasi pesanan</h3><p data-i18n="s3p">Admin kami cek ulang pesanan, lalu infokan ongkir dan jadwal kirim ke alamatmu.</p></div>
+      <div class="step reveal"><h3 data-i18n="s4t">Pesanan dikirim</h3><p data-i18n="s4p">Pesanan dikirim dalam kemasan vacuum-sealed, siap masuk freezer.</p></div>
     </div>
-    <div class="schedule reveal"><span class="pill" data-i18n="pill1">💰 Harga: segera hadir</span><span class="pill alt" data-i18n="pill2">🚚 Jadwal &amp; area kirim: segera hadir</span></div>
+    <div class="schedule reveal"><span class="pill" data-i18n="pill1">💰 Mulai Rp39.000 / 6 tusuk</span><span class="pill alt" data-i18n="pill2">🚚 Ongkir dikonfirmasi via WhatsApp</span></div>
   </div>
 </section>
 
@@ -452,8 +548,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   <div class="wrap">
     <div class="reveal"><span class="eyebrow">FAQ</span><h2 data-i18n-html="faq_h2">Ada <em>pertanyaan?</em></h2><p class="sub" data-i18n="faq_sub">Belum ketemu jawabannya? Langsung chat kami di WhatsApp atau DM Instagram @namufoodofficial.</p></div>
     <div class="reveal">
-      <details open><summary data-i18n="q1">Berapa harganya?</summary><p data-i18n="a1">Daftar harga resmi segera hadir. Sementara itu, silakan tanya langsung lewat WhatsApp 0878-4277-1981.</p></details>
-      <details><summary data-i18n="q2">Pengiriman ke mana saja dan kapan?</summary><p data-i18n="a2">Info area dan jadwal pengiriman sedang kami finalkan dan segera hadir di website ini serta Instagram @namufoodofficial.</p></details>
+      <details open><summary data-i18n="q1">Berapa harganya?</summary><p data-i18n="a1">Sate Taichan Gendut, Sate Bawah Pohon, dan Sate Lilit mulai Rp39.000 untuk 6 tusuk (±200 gr). Ada juga Paket Gym Bro Rp55.000 (9 tusuk) dan Body Builder Rp94.000 (15 tusuk), plus tambahan Rp6.500 per tusuk. Harga Katsu menyusul.</p></details>
+      <details><summary data-i18n="q2">Berapa ongkirnya?</summary><p data-i18n="a2">Ongkir dihitung sesuai alamatmu. Setelah kamu kirim pesanan lewat WhatsApp, admin kami akan menginfokan ongkir dan jadwal kirimnya.</p></details>
       <details><summary data-i18n="q3">Kapan menu Sei tersedia?</summary><p data-i18n="a3">Sei sedang kami siapkan dan segera hadir. Follow Instagram @namufoodofficial supaya tidak ketinggalan kabarnya.</p></details>
       <details><summary data-i18n="q4">Bagaimana cara menyimpannya?</summary><p data-i18n="a4">Simpan di freezer (-18°C), tahan hingga 2 minggu dalam kemasan tertutup rapat. Cara defrost dan menghangatkan ada di bagian Panduan Penyimpanan &amp; Penyajian di atas.</p></details>
       <details><summary data-i18n="q5">Bisa pesan untuk acara atau hantaran?</summary><p data-i18n="a5">Bisa. Ceritakan kebutuhanmu lewat WhatsApp, nanti kami bantu atur paketnya.</p></details>
@@ -474,57 +570,78 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
 <footer><div class="wrap"><span>© 2026 Namufood · Namu Sate House</span><a href="https://www.instagram.com/namufoodofficial/" target="_blank" rel="noopener">Instagram @namufoodofficial</a><span data-i18n="foot">Namu Sate House · Spesialis Sate Taichan Gendut</span></div></footer>
 
+<div class="cartbar" id="cartbar" aria-live="polite"><div class="sum"><span id="cbCount">0 item</span><small id="cbTotal">Rp0</small></div><button type="button" id="cbOpen" data-i18n="cb_btn">Lihat pesanan</button></div>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drTitle"><div class="bg" data-close></div><div class="panel-d">
+  <header><h3 id="drTitle" data-i18n="dr_t">Pesanan kamu</h3><button class="x" type="button" data-close aria-label="Tutup">×</button></header>
+  <div class="body"><div id="lines"></div>
+    <div class="form-d"><label for="fName" data-i18n="f_name">Nama</label><input id="fName" autocomplete="name">
+    <label for="fAddr" data-i18n="f_addr">Alamat / area pengiriman</label><textarea id="fAddr" autocomplete="street-address"></textarea>
+    <label for="fNote" data-i18n="f_note">Catatan (opsional)</label><input id="fNote" data-i18n-ph="f_note_ph"></div></div>
+  <footer><div class="tot"><span data-i18n="subtotal">Subtotal</span><span id="drTotal">Rp0</span></div><div class="tot-note" data-i18n="tot_note">Belum termasuk ongkir. Ongkir & jadwal kirim dikonfirmasi admin lewat WhatsApp.</div>
+  <a class="btn btn-wa" id="sendWA" href="#" target="_blank" rel="noopener"><svg class="wa-ico"><use href="#wa"/></svg><span data-i18n="send">Kirim pesanan ke WhatsApp</span></a></footer>
+</div></div>
 <a class="fab wa-link" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg style="color:#fff"><use href="#wa"/></svg></a>
 
 <script>
 const WA="6287842771981";
 const T={
- id:{nav_story:"Cerita",nav_menu:"Menu",nav_vid:"Kisah Taichan",nav_how:"Cara Pesan",nav_guide:"Penyajian",cta_short:"Pesan",badge:"Namu Sate House · Spesialis Sate Taichan",
+ id:{from:"Mulai dari",reg_size:"6 tusuk · ±200 gr",add:"+ Tambah ke pesanan",added:"✓ Ditambahkan",
+  pk_eyebrow:"Paket Protein",pk_h2:"Buat kamu yang <em>lagi bulking</em>",pk_p:"Daging ayam utuh, potongan gendut ±33 gr per tusuk, dibakar tanpa saus kacang. Pilih ukuran sesuai target harianmu, lalu pilih rasanya.",
+  pk_pop:"Paling pas",pk1_l:"Reguler",pk1_a:"6 tusuk",pk1_b:"±200 gr daging ayam",pk1_c:"Pas untuk 1 kali makan",pk2_l:"Medium",pk2_a:"9 tusuk",pk2_b:"±300 gr daging ayam",pk2_c:"Hemat Rp3.500 dibanding satuan",pk3_l:"Large",pk3_a:"15 tusuk",pk3_b:"±500 gr daging ayam",pk3_c:"Stok meal prep beberapa hari",
+  ex_t:"Kurang nendang? Tambah satuan",ex_p:"Rp6.500 per tusuk, rasa bebas pilih.",ex_btn:"+ 1 tusuk",pk_note:"Berat ±, bisa sedikit berbeda per batch. Harga belum termasuk ongkir.",
+  cb_btn:"Lihat pesanan",dr_t:"Pesanan kamu",f_name:"Nama",f_addr:"Alamat / area pengiriman",f_note:"Catatan (opsional)",f_note_ph:"Misal: kirim hari Sabtu",subtotal:"Subtotal",tot_note:"Belum termasuk ongkir. Ongkir & jadwal kirim dikonfirmasi admin lewat WhatsApp.",send:"Kirim pesanan ke WhatsApp",
+  empty:"Belum ada pesanan. Pilih paket di menu dulu ya.",items:"tusuk",pack:"Paket",extra:"Tambahan satuan",
+  o_hi:"Halo Namufood, saya mau pesan:",o_sub:"Subtotal",o_ong:"(belum termasuk ongkir)",o_name:"Nama",o_addr:"Alamat",o_note:"Catatan",o_end:"Mohon info ongkir dan konfirmasi pesanannya ya 🙏",
+  nav_story:"Cerita",nav_menu:"Menu",nav_pack:"Paket Protein",nav_vid:"Kisah Taichan",nav_how:"Cara Pesan",nav_guide:"Penyajian",cta_short:"Pesan",badge:"Namu Sate House · Spesialis Sate Taichan",
   hero_h1:"Sate Taichan <em>Gendut</em>, andalan Namufood.",
   hero_lead:"Potongan ayam gendut dan juicy dengan racikan khusus chef kami, gurih tanpa bumbu kacang, paling nikmat dicocol sambal pedas dan perasan jeruk nipis. Dibuat rumahan dan dikemas vacuum-sealed.",
-  cta_main:"Pesan via WhatsApp",cta_menu:"Lihat Menu →",meta1b:"Taichan Gendut",meta1:"Menu spesialis",meta2:"Rasa tetap terjaga",meta3b:"Segera hadir",meta3:"Info harga & pengiriman",
+  cta_main:"Pesan via WhatsApp",cta_menu:"Lihat Menu →",meta1b:"Taichan Gendut",meta1:"Menu spesialis",meta2:"Rasa tetap terjaga",meta3b:"Mulai Rp39rb",meta3:"6 tusuk · ±200 gr",
   mq:["Sate Taichan Gendut","Spesialis Taichan","Sate Bawah Pohon","Sate Lilit","Katsu","Sei · Coming Soon","Vacuum-Sealed","@namufoodofficial"],
   story_eyebrow:"Cerita kami",story_h2:"Setiap pesanan, kami sambut seperti <em>tamu</em>.",word_small:"menyambut tamu dengan hangat",
   story_p1:"Nama Namu diambil dari kata \"bertamu\". Buat kami, menjamu tamu artinya menyajikan yang terbaik: makanan yang dimasak dengan teliti, bumbu yang tidak setengah-setengah, dan rasa yang bikin orang ingin datang lagi.",
   story_p2:"Namufood lahir pada November 2026 dengan satu misi sederhana: membawa kehangatan dapur rumahan ke meja makanmu. Di bawah Namufood ada Namu Sate House, lini sate kami. Andalannya adalah Sate Taichan Gendut, disiapkan sesuai pesanan lalu dikemas vacuum-sealed supaya rasanya tetap terjaga sampai tiba di rumahmu.",
   chef_t:"Di balik dapur Namu",chef_p:"Chef kami telah teruji lewat pengalaman sebagai asisten Bu Fransisca di acara masak legendaris Indonesia. Pengalaman itulah yang kami bawa ke setiap tusuk sate Namu.",
-  menu_eyebrow:"Menu",menu_h2:"Menu <em>Namu Sate House</em>",menu_p:"Semua menu dikemas vacuum-sealed dan siap kamu masak atau panaskan di rumah. Detail harga dan pengiriman segera hadir, sementara itu silakan tanya lewat WhatsApp.",
-  tag_best:"Spesialis",tag_bali:"Bumbu Kuning",tag_smoke:"Segera hadir",tag_crispy:"Crispy",price:"Harga segera hadir",ask:"Tanya →",soon:"Coming soon",follow:"Follow IG →",
+  menu_eyebrow:"Menu",menu_h2:"Menu <em>Namu Sate House</em>",menu_p:"Pilih ukuran, klik tambah, lalu kirim pesananmu ke WhatsApp. Semua sate dikemas vacuum-sealed, siap kamu masak atau panaskan di rumah.",
+  tag_best:"Spesialis",tag_bali:"Bumbu Kuning",tag_smoke:"Segera hadir",tag_crispy:"Crispy",price:"Harga menyusul",ask:"Tanya →",soon:"Coming soon",follow:"Follow IG →",
   d_taichan:"Menu spesialis Namu Sate House. Sate putih ala Jakarta dengan potongan ayam gendut dan juicy, dibumbui racikan khusus chef kami, paling nikmat dicocol sambal pedas dan perasan jeruk nipis.",
   d_bp:"Potongan ayam besar ala taichan, tapi dibumbui racikan khas Bali yang kuning dan harum. Buat kamu yang suka taichan dengan rasa rempah.",d_lilit:"Sate lilit berbumbu kuning khas Bali, dililitkan di tusuk bambu lalu dibakar hingga harum dan sedikit gosong di pinggirnya.",tag_lilit:"Bumbu Kuning",tag_bp:"Bumbu Bali",grill_eyebrow:"Langsung dari panggangan",grill_h2:"Dibakar fresh, <em>harumnya sampai sini</em>",grill_p:"Setiap tusuk dibakar di atas arang sampai matang merata. Ini tiga andalan Namu Sate House saat di panggangan.",gcap1:"Sate Taichan Gendut",gcap2:"Sate Bawah Pohon",gcap3:"Sate Lilit",cap5:"Tiga andalan Namu",cap6:"Siap disajikan",
   d_sei:"Menu baru yang sedang kami siapkan. Pantau Instagram kami untuk kabar peluncurannya.",
   d_katsu:"Dibalut panko yang renyah keemasan. Tinggal goreng atau panggang, cocok untuk lauk keluarga maupun bekal.",
   vid_eyebrow:"Kisah Sate Taichan",vid_h2:"Sate kok <em>pucat?</em> Justru itu rahasianya.",
   vid_p:"Tonton cerita singkat asal-usul sate taichan, sate putih tanpa bumbu kacang yang lahir di Senayan, Jakarta. Versi Namu kami buat lebih gendut dan juicy.",
-  why_eyebrow:"Kenapa Namufood",why_h2:"Rasa rumahan, <em>tanpa repot</em>",
-  w1t:"Dibuat sesuai pesanan",w1p:"Setiap batch disiapkan untuk pesanan yang masuk, bukan stok yang menumpuk.",
-  w2t:"Vacuum-sealed",w2p:"Kemasan kedap udara menjaga bumbu meresap dan rasa tetap terjaga hingga tiba di rumahmu.",
-  w3t:"Praktis di rumah",w3p:"Simpan di freezer, lalu masak kapan pun kamu mau. Cocok untuk makan keluarga, arisan, atau stok mingguan.",
-  w4t:"Siap jadi hantaran",w4p:"Dikemas rapi dalam tas cantik, jadi pas juga untuk dibawa bertamu atau dijadikan hadiah.",
-  how_eyebrow:"Cara pesan",how_h2:"Pesan <em>semudah chat</em>",how_p:"Detail harga, jadwal, dan area pengiriman sedang kami finalkan dan segera hadir.",
-  s1t:"Pilih menu",s1p:"Sate Taichan Gendut, Sate Bawah Pohon, Sate Lilit, Katsu, atau campur semuanya.",s2t:"Chat WhatsApp",s2p:"Kirim pesananmu ke 0878-4277-1981. Tim kami akan bantu cek ketersediaan.",
-  s3t:"Konfirmasi pesanan",s3p:"Tim kami akan mengonfirmasi detail pesanan, harga, dan jadwalnya.",s4t:"Pesanan dikirim",s4p:"Pesanan dikirim dalam kemasan vacuum-sealed. Info area dan jadwal kirim segera hadir.",
-  pill1:"💰 Harga: segera hadir",pill2:"🚚 Jadwal & area kirim: segera hadir",
+  why_eyebrow:"Kenapa Namufood",why_h2:"Gendut beneran, <em>bukan cuma nama</em>",why_p:"Enam alasan kenapa sekali coba, kamu bakal balik lagi.",
+  w1t:"±33 gr per tusuk",w1p:"Bukan sate tipis yang habis sekali gigit. Tiap tusuk berisi potongan ayam gendut dan juicy, beratnya jelas di setiap paket.",w2t:"Racikan chef berpengalaman",w2p:"Bumbu diracik chef yang pernah menjadi asisten Bu Fransisca di acara masak legendaris Indonesia.",w3t:"Ramah target protein",w3p:"Daging ayam utuh, dibakar, tanpa saus kacang. Pilih paket Newbie sampai Body Builder sesuai kebutuhanmu.",w4t:"Dibuat sesuai pesanan",w4p:"Setiap batch disiapkan untuk pesanan yang masuk, bukan stok yang menumpuk.",w5t:"Vacuum-sealed, tahan 2 minggu",w5p:"Kemasan kedap udara mengunci bumbu. Simpan di freezer -18°C dan masak kapan pun kamu mau.",w6t:"Harga jelas, pesan sekali klik",w6p:"Pilih paket di website, pesananmu langsung tersusun rapi di WhatsApp. Tinggal konfirmasi ongkir.",
+  how_eyebrow:"Cara pesan",how_h2:"Pesan <em>semudah chat</em>",how_p:"Pilih paket di website, kirim ke WhatsApp, dan tim kami konfirmasi ongkir serta jadwal kirimnya.",
+  s1t:"Pilih menu",s1p:"Pilih rasa dan paket (Newbie, Gym Bro, atau Body Builder), lalu klik tambah ke pesanan.",s2t:"Kirim ke WhatsApp",s2p:"Satu klik, rincian pesanan dan totalnya langsung terkirim ke 0878-4277-1981.",
+  s3t:"Konfirmasi pesanan",s3p:"Admin kami cek ulang pesanan, lalu infokan ongkir dan jadwal kirim ke alamatmu.",s4t:"Pesanan dikirim",s4p:"Pesanan dikirim dalam kemasan vacuum-sealed, siap masuk freezer.",
+  pill1:"💰 Mulai Rp39.000 / 6 tusuk",pill2:"🚚 Ongkir dikonfirmasi via WhatsApp",
   gal_eyebrow:"Dari dapur kami",gal_h2:"Dikemas rapi, <em>sampai dengan aman</em>",cap1:"Satu paket, banyak pilihan",cap3:"Siap jadi hantaran",cap4:"Vacuum-sealed per menu",
   faq_h2:"Ada <em>pertanyaan?</em>",faq_sub:"Belum ketemu jawabannya? Langsung chat kami di WhatsApp atau DM Instagram @namufoodofficial.",
-  q1:"Berapa harganya?",a1:"Daftar harga resmi segera hadir. Sementara itu, silakan tanya langsung lewat WhatsApp 0878-4277-1981.",
-  q2:"Pengiriman ke mana saja dan kapan?",a2:"Info area dan jadwal pengiriman sedang kami finalkan dan segera hadir di website ini serta Instagram @namufoodofficial.",
+  q1:"Berapa harganya?",a1:"Sate Taichan Gendut, Sate Bawah Pohon, dan Sate Lilit mulai Rp39.000 untuk 6 tusuk (±200 gr). Ada juga Paket Gym Bro Rp55.000 (9 tusuk) dan Body Builder Rp94.000 (15 tusuk), plus tambahan Rp6.500 per tusuk. Harga Katsu menyusul.",
+  q2:"Berapa ongkirnya?",a2:"Ongkir dihitung sesuai alamatmu. Setelah kamu kirim pesanan lewat WhatsApp, admin kami akan menginfokan ongkir dan jadwal kirimnya.",
   q3:"Kapan menu Sei tersedia?",a3:"Sei sedang kami siapkan dan segera hadir. Follow Instagram @namufoodofficial supaya tidak ketinggalan kabarnya.",
   q4:"Bagaimana cara menyimpannya?",a4:"Simpan di freezer (-18°C), tahan hingga 2 minggu dalam kemasan tertutup rapat. Cara defrost dan menghangatkan ada di bagian Panduan Penyimpanan & Penyajian di atas.",
   q5:"Bisa pesan untuk acara atau hantaran?",a5:"Bisa. Ceritakan kebutuhanmu lewat WhatsApp, nanti kami bantu atur paketnya.",
   cta_h2:"Jadilah <em>tamu</em> pertama kami.",cta_p:"Cobain Sate Taichan Gendut dari Namufood. Chat kami di WhatsApp, dan follow Instagram untuk update menu terbaru.",foot:"Namu Sate House · Spesialis Sate Taichan Gendut",
   wa_msg:"Halo Namufood, saya mau pesan Sate Taichan Gendut dari Namufood 🙏",wa_item:"Halo Namufood, saya mau tanya harga & paket {item} dari Namufood 🙏",
   title:"Namufood — Spesialis Sate Taichan Gendut | Namu Sate House"},
- en:{nav_story:"Our Story",nav_menu:"Menu",nav_vid:"Taichan Story",nav_how:"How to Order",nav_guide:"Serving",cta_short:"Order",badge:"Namu Sate House · Sate Taichan Specialist",
+ en:{from:"Starting at",reg_size:"6 skewers · ±200 g",add:"+ Add to order",added:"✓ Added",
+  pk_eyebrow:"Protein Packs",pk_h2:"Made for your <em>bulking season</em>",pk_p:"Whole chicken meat, chunky ±33 g skewers, grilled with no peanut sauce. Pick the size that fits your daily goal, then pick the flavour.",
+  pk_pop:"Best fit",pk1_l:"Regular",pk1_a:"6 skewers",pk1_b:"±200 g chicken",pk1_c:"Right for one meal",pk2_l:"Medium",pk2_a:"9 skewers",pk2_b:"±300 g chicken",pk2_c:"Save Rp3,500 vs single skewers",pk3_l:"Large",pk3_a:"15 skewers",pk3_b:"±500 g chicken",pk3_c:"Meal-prep stock for a few days",
+  ex_t:"Need more? Add single skewers",ex_p:"Rp6,500 per skewer, any flavour.",ex_btn:"+ 1 skewer",pk_note:"Weights are approximate and may vary slightly per batch. Prices exclude delivery.",
+  cb_btn:"View order",dr_t:"Your order",f_name:"Name",f_addr:"Delivery address / area",f_note:"Note (optional)",f_note_ph:"e.g. deliver on Saturday",subtotal:"Subtotal",tot_note:"Delivery not included. Our admin confirms the fee and schedule on WhatsApp.",send:"Send order to WhatsApp",
+  empty:"No items yet. Pick a pack from the menu first.",items:"skewers",pack:"Pack",extra:"Extra skewers",
+  o_hi:"Hi Namufood, I'd like to order:",o_sub:"Subtotal",o_ong:"(delivery not included)",o_name:"Name",o_addr:"Address",o_note:"Note",o_end:"Please let me know the delivery fee and confirm my order 🙏",
+  nav_story:"Our Story",nav_menu:"Menu",nav_pack:"Protein Packs",nav_vid:"Taichan Story",nav_how:"How to Order",nav_guide:"Serving",cta_short:"Order",badge:"Namu Sate House · Sate Taichan Specialist",
   hero_h1:"Sate Taichan <em>Gendut</em>, the pride of Namufood.",
   hero_lead:"Chunky, juicy chicken skewers in our chef's special marinade, savoury without peanut sauce, best dipped in fiery sambal with a squeeze of lime. Homemade and vacuum-sealed.",
-  cta_main:"Order on WhatsApp",cta_menu:"See the Menu →",meta1b:"Taichan Gendut",meta1:"Our specialty",meta2:"Flavour locked in",meta3b:"Coming soon",meta3:"Pricing & delivery info",
+  cta_main:"Order on WhatsApp",cta_menu:"See the Menu →",meta1b:"Taichan Gendut",meta1:"Our specialty",meta2:"Flavour locked in",meta3b:"From Rp39k",meta3:"6 skewers · ±200 g",
   mq:["Sate Taichan Gendut","Taichan Specialist","Sate Bawah Pohon","Sate Lilit","Katsu","Sei · Coming Soon","Vacuum-Sealed","@namufoodofficial"],
   story_eyebrow:"Our story",story_h2:"We welcome every order like a <em>guest</em>.",word_small:"to welcome guests warmly",
   story_p1:"Namu comes from the Indonesian word \"bertamu\", visiting as a guest. To us, hosting means serving our very best: food cooked with care, seasoning that never cuts corners, and flavour that brings people back.",
   story_p2:"Namufood was born in November 2026 with a simple mission: to bring the warmth of a home kitchen to your table. Namu Sate House is our satay line, and its signature is Sate Taichan Gendut, prepared to order and vacuum-sealed so the flavour stays intact all the way to your home.",
   chef_t:"Behind the Namu kitchen",chef_p:"Our chef earned their skills as an assistant to Bu Fransisca on one of Indonesia's legendary cooking shows, and brings that experience to every skewer.",
-  menu_eyebrow:"Menu",menu_h2:"The <em>Namu Sate House</em> menu",menu_p:"Every item comes vacuum-sealed, ready to cook or reheat at home. Pricing and delivery details are coming soon. In the meantime, ask us on WhatsApp.",
+  menu_eyebrow:"Menu",menu_h2:"The <em>Namu Sate House</em> menu",menu_p:"Pick a size, tap add, then send your order to WhatsApp. Every satay comes vacuum-sealed, ready to cook or reheat at home.",
   tag_best:"Specialty",tag_bali:"Yellow Spice",tag_smoke:"Coming soon",tag_crispy:"Crispy",price:"Price coming soon",ask:"Ask →",soon:"Coming soon",follow:"Follow IG →",
   d_taichan:"Namu Sate House's specialty. Jakarta-style white satay with chunky, juicy chicken in our chef's special marinade, best dipped in fiery sambal with a squeeze of lime.",
   d_bp:"Chunky taichan-style chicken skewers in a golden Balinese spice blend. For taichan lovers who want more spice.",d_lilit:"Balinese sate lilit in a golden yellow spice blend, wrapped around bamboo skewers and grilled until fragrant and lightly charred.",tag_lilit:"Yellow Spice",tag_bp:"Balinese Spice",grill_eyebrow:"Fresh off the grill",grill_h2:"Grilled fresh, <em>you can almost smell it</em>",grill_p:"Every skewer is grilled over charcoal until evenly cooked. Here are Namu Sate House's three signatures on the grill.",gcap1:"Sate Taichan Gendut",gcap2:"Sate Bawah Pohon",gcap3:"Sate Lilit",cap5:"Namu's three signatures",cap6:"Ready to serve",
@@ -532,19 +649,16 @@ const T={
   d_katsu:"Coated in golden, crunchy panko. Just fry or bake, perfect for family meals or lunch boxes.",
   vid_eyebrow:"The Taichan Story",vid_h2:"Pale satay? <em>That's the secret.</em>",
   vid_p:"Watch the short story of sate taichan, the white satay without peanut sauce that was born in Senayan, Jakarta. Namu's version is chunkier and juicier.",
-  why_eyebrow:"Why Namufood",why_h2:"Home-cooked flavour, <em>zero hassle</em>",
-  w1t:"Made to order",w1p:"Each batch is prepared for the orders that come in, not left sitting as stock.",
-  w2t:"Vacuum-sealed",w2p:"Airtight packaging locks in the seasoning and keeps the flavour intact until it reaches you.",
-  w3t:"Easy at home",w3p:"Keep it in the freezer and cook whenever you like. Great for family dinners, gatherings, or weekly stock.",
-  w4t:"Gift-ready",w4p:"Neatly packed in a pretty bag, perfect to bring when visiting or to give as a gift.",
-  how_eyebrow:"How to order",how_h2:"Ordering is <em>as easy as a chat</em>",how_p:"Pricing, schedule and delivery area are being finalised and coming soon.",
-  s1t:"Pick your menu",s1p:"Sate Taichan Gendut, Sate Bawah Pohon, Sate Lilit, Katsu, or mix them all.",s2t:"Chat WhatsApp",s2p:"Send your order to 0878-4277-1981. Our team will check availability for you.",
-  s3t:"Confirm your order",s3p:"Our team will confirm your order details, price and schedule.",s4t:"Order delivered",s4p:"Your order arrives vacuum-sealed. Delivery area and schedule info coming soon.",
-  pill1:"💰 Pricing: coming soon",pill2:"🚚 Schedule & area: coming soon",
+  why_eyebrow:"Why Namufood",why_h2:"Truly chunky, <em>not just a name</em>",why_p:"Six reasons you will come back after the first bite.",
+  w1t:"±33 g per skewer",w1p:"Not the thin kind that disappears in one bite. Every skewer is a chunky, juicy piece of chicken, with the weight stated on every pack.",w2t:"An experienced chef's recipe",w2p:"Seasoned by a chef who assisted Bu Fransisca on one of Indonesia's legendary cooking shows.",w3t:"Protein-goal friendly",w3p:"Whole chicken meat, grilled, no peanut sauce. Pick from Newbie to Body Builder to match your needs.",w4t:"Made to order",w4p:"Each batch is prepared for the orders that come in, not left sitting as stock.",w5t:"Vacuum-sealed, keeps 2 weeks",w5p:"Airtight packaging locks in the seasoning. Keep it at -18°C and cook whenever you like.",w6t:"Clear prices, one-tap ordering",w6p:"Pick your pack on the site and your order lands neatly in WhatsApp. Just confirm the delivery fee.",
+  how_eyebrow:"How to order",how_h2:"Ordering is <em>as easy as a chat</em>",how_p:"Pick your pack on the website, send it to WhatsApp, and our team confirms delivery fee and schedule.",
+  s1t:"Pick your menu",s1p:"Choose a flavour and a pack (Newbie, Gym Bro or Body Builder), then add it to your order.",s2t:"Send to WhatsApp",s2p:"One tap sends your order details and total to 0878-4277-1981.",
+  s3t:"Confirm your order",s3p:"Our admin double-checks your order and confirms the delivery fee and schedule.",s4t:"Order delivered",s4p:"Your order arrives vacuum-sealed, ready for the freezer.",
+  pill1:"💰 From Rp39,000 / 6 skewers",pill2:"🚚 Delivery fee confirmed on WhatsApp",
   gal_eyebrow:"From our kitchen",gal_h2:"Packed with care, <em>delivered safely</em>",cap1:"One bundle, plenty of choice",cap3:"Gift-ready",cap4:"Vacuum-sealed per item",
   faq_h2:"Got <em>questions?</em>",faq_sub:"Can't find your answer? Chat with us on WhatsApp or DM us on Instagram @namufoodofficial.",
-  q1:"How much does it cost?",a1:"Our official price list is coming soon. In the meantime, ask us on WhatsApp at 0878-4277-1981.",
-  q2:"Where and when do you deliver?",a2:"Delivery area and schedule are being finalised and will be announced here and on Instagram @namufoodofficial soon.",
+  q1:"How much does it cost?",a1:"Sate Taichan Gendut, Sate Bawah Pohon and Sate Lilit start at Rp39,000 for 6 skewers (±200 g). There is also the Gym Bro pack at Rp55,000 (9 skewers) and Body Builder at Rp94,000 (15 skewers), plus Rp6,500 per extra skewer. Katsu pricing coming soon.",
+  q2:"How much is delivery?",a2:"The delivery fee depends on your address. After you send your order on WhatsApp, our admin will confirm the fee and delivery schedule.",
   q3:"When will Sei be available?",a3:"Sei is in the works and coming soon. Follow @namufoodofficial on Instagram so you don't miss it.",
   q4:"How should I store it?",a4:"Keep it in the freezer (-18°C) for up to 2 weeks in its sealed pack. Defrosting and reheating steps are in the Storage & Serving Guide above.",
   q5:"Can I order for events or gifts?",a5:"Absolutely. Tell us what you need on WhatsApp and we'll help put a package together.",
@@ -561,8 +675,64 @@ function setLang(l){
   document.querySelectorAll(".wa-item").forEach(a=>a.href=waURL(d.wa_item.replace("{item}",a.dataset.item)));
   const items=d.mq.map(x=>"<span>"+x+"</span>").join("");document.getElementById("mq").innerHTML=items+items;
   document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.lang===l));
+  document.querySelectorAll("[data-i18n-ph]").forEach(e=>{const k=e.dataset.i18nPh;if(d[k]!=null)e.placeholder=d[k]});
+  LANG=l;if(typeof buildPickers==="function"){buildPickers();renderCart()}
   try{localStorage.setItem("namu-lang",l)}catch(e){}
 }
+let LANG="id";
+
+/* ===== ORDER CART ===== */
+const FLAVORS=["Sate Taichan Gendut","Sate Bawah Pohon","Sate Lilit"];
+const PACKS={s:{name:"Newbie",pcs:6,gr:200,price:39000},m:{name:"Gym Bro",pcs:9,gr:300,price:55000},l:{name:"Body Builder",pcs:15,gr:500,price:94000}};
+const EXTRA=6500;
+const rp=n=>"Rp"+n.toLocaleString("id-ID");
+let cart=[];try{cart=JSON.parse(localStorage.getItem("namu-cart")||"[]").filter(l=>FLAVORS.includes(l.f)&&(l.p==="x"||PACKS[l.p])&&l.q>0)}catch(e){cart=[]}
+const saveCart=()=>{try{localStorage.setItem("namu-cart",JSON.stringify(cart))}catch(e){}};
+const unit=l=>l.p==="x"?EXTRA:PACKS[l.p].price;
+const total=()=>cart.reduce((a,l)=>a+unit(l)*l.q,0);
+function addToCart(f,p,btn){
+  const ex=cart.find(l=>l.f===f&&l.p===p);ex?ex.q++:cart.push({f,p,q:1});saveCart();renderCart();
+  if(btn){const d=T[LANG];btn.classList.add("done");btn.textContent=d.added;clearTimeout(btn._t);btn._t=setTimeout(()=>{btn.classList.remove("done");btn.textContent=btn.dataset.i18n==="ex_btn"?d.ex_btn:d.add},1200)}
+}
+function lineLabel(l){const d=T[LANG];return l.p==="x"?{t:l.f,s:d.extra+" · "+rp(EXTRA)+"/"+(LANG==="id"?"tusuk":"skewer")}:{t:l.f,s:d.pack+" "+PACKS[l.p].name+" · "+PACKS[l.p].pcs+" "+d.items+" · ±"+PACKS[l.p].gr+(LANG==="id"?" gr":" g")}}
+function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function renderCart(){
+  const d=T[LANG],n=cart.reduce((a,l)=>a+l.q,0),box=document.getElementById("lines");
+  document.getElementById("cartbar").classList.toggle("show",n>0);document.body.classList.toggle("has-cart",n>0);
+  document.getElementById("cbCount").textContent=n+(LANG==="id"?" item di pesanan":(n>1?" items in order":" item in order"));
+  document.getElementById("cbTotal").textContent=rp(total())+" · "+(LANG==="id"?"belum ongkir":"excl. delivery");
+  document.getElementById("drTotal").textContent=rp(total());
+  box.replaceChildren();
+  if(!cart.length){box.appendChild(el("p","empty",d.empty))}
+  cart.forEach((l,i)=>{const r=el("div","line"),info=el("div","info"),lb=lineLabel(l);info.append(el("b",null,lb.t),el("span",null,lb.s));
+    const q=el("div","qty"),mi=el("button",null,"−"),pl=el("button",null,"+");mi.type=pl.type="button";mi.setAttribute("aria-label","Kurangi");pl.setAttribute("aria-label","Tambah");
+    mi.addEventListener("click",()=>{l.q--;if(l.q<1)cart.splice(i,1);saveCart();renderCart()});pl.addEventListener("click",()=>{l.q++;saveCart();renderCart()});
+    q.append(mi,el("span",null,l.q),pl);r.append(info,q,el("span","lp",rp(unit(l)*l.q)));box.appendChild(r)});
+  const s=document.getElementById("sendWA");s.setAttribute("aria-disabled",cart.length?"false":"true");s.href=waURL(orderText());
+}
+function orderText(){
+  const d=T[LANG],v=id=>document.getElementById(id).value.trim();
+  let t=d.o_hi+"\n";cart.forEach((l,i)=>{const lb=lineLabel(l);t+=`${i+1}. ${lb.t} | ${lb.s} | x${l.q} = ${rp(unit(l)*l.q)}\n`});
+  t+=`\n${d.o_sub}: ${rp(total())} ${d.o_ong}\n`;
+  if(v("fName"))t+=`${d.o_name}: ${v("fName")}\n`;if(v("fAddr"))t+=`${d.o_addr}: ${v("fAddr")}\n`;if(v("fNote"))t+=`${d.o_note}: ${v("fNote")}\n`;
+  return t+"\n"+d.o_end;
+}
+["fName","fAddr","fNote"].forEach(id=>document.getElementById(id).addEventListener("input",()=>{document.getElementById("sendWA").href=waURL(orderText())}));
+function buildPickers(){
+  const d=T[LANG];
+  document.querySelectorAll(".picker").forEach(pk=>{const box=pk.querySelector(".sizes"),cur=pk.dataset.sel||"s";box.replaceChildren();
+    Object.entries(PACKS).forEach(([k,P])=>{const b=el("button");b.type="button";b.setAttribute("aria-pressed",k===cur);b.append(el("b",null,P.name),el("span",null,P.pcs+" "+(LANG==="id"?"tsk":"pcs")+" · "+rp(P.price).replace("Rp","")));
+      b.addEventListener("click",()=>{pk.dataset.sel=k;box.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b))});box.appendChild(b)})});
+  document.querySelectorAll(".pack select,#exFlavor").forEach(sel=>{const v=sel.value;sel.replaceChildren();FLAVORS.forEach(f=>{const o=el("option",null,f);o.value=f;sel.appendChild(o)});if(v)sel.value=v});
+}
+document.querySelectorAll(".picker .add-btn").forEach(b=>b.addEventListener("click",()=>{const pk=b.closest(".picker");addToCart(pk.dataset.item,pk.dataset.sel||"s",b)}));
+document.querySelectorAll(".pack .add-btn").forEach(b=>b.addEventListener("click",()=>{const pk=b.closest(".pack");addToCart(pk.querySelector("select").value,pk.dataset.pack,b)}));
+document.getElementById("exAdd").addEventListener("click",e=>addToCart(document.getElementById("exFlavor").value,"x",e.currentTarget));
+const drawer=document.getElementById("drawer");
+document.getElementById("cbOpen").addEventListener("click",()=>{drawer.classList.add("open");renderCart()});
+drawer.querySelectorAll("[data-close]").forEach(x=>x.addEventListener("click",()=>drawer.classList.remove("open")));
+addEventListener("keydown",e=>{if(e.key==="Escape")drawer.classList.remove("open")});
+
 document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
 let start="id";try{start=localStorage.getItem("namu-lang")||"id"}catch(e){}
 if(location.hash==="#en")start="en";
